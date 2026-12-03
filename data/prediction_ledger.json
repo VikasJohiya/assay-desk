@@ -7744,7 +7744,7 @@
     "graded_at": ""
   },
   {
-    "target_date": "2026-12-03",
+    "target_date": "2026-12-02",
     "horizon": 1,
     "made_at": "",
     "cutoff": "",
@@ -7754,7 +7754,39 @@
     "mag_low": null,
     "mag_high": null,
     "reasoning": [],
-    "actual_pct": 1.105,
+    "actual_pct": 1.428,
+    "actual_dir": "up",
+    "hit": true,
+    "graded_at": ""
+  },
+  {
+    "target_date": "2026-12-02",
+    "horizon": 5,
+    "made_at": "",
+    "cutoff": "",
+    "direction": "down",
+    "confidence": 0.57,
+    "prob_up": 0.43,
+    "mag_low": null,
+    "mag_high": null,
+    "reasoning": [],
+    "actual_pct": 3.302,
+    "actual_dir": "up",
+    "hit": false,
+    "graded_at": ""
+  },
+  {
+    "target_date": "2026-12-03",
+    "horizon": 1,
+    "made_at": "",
+    "cutoff": "",
+    "direction": "up",
+    "confidence": 0.63,
+    "prob_up": 0.63,
+    "mag_low": null,
+    "mag_high": null,
+    "reasoning": [],
+    "actual_pct": 0.391,
     "actual_dir": "up",
     "hit": true,
     "graded_at": ""
@@ -7770,7 +7802,7 @@
     "mag_low": null,
     "mag_high": null,
     "reasoning": [],
-    "actual_pct": 2.973,
+    "actual_pct": 4.471,
     "actual_dir": "up",
     "hit": false,
     "graded_at": ""
