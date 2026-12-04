@@ -12,9 +12,9 @@
       },
       "accumulate": {
         "label": "Reasonable to accumulate",
-        "n": 2439,
-        "pct_positive": 0.636,
-        "median_fwd_pct": 2.06
+        "n": 2440,
+        "pct_positive": 0.635,
+        "median_fwd_pct": 2.05
       }
     },
     "6-month": {
@@ -26,7 +26,7 @@
       },
       "accumulate": {
         "label": "Reasonable to accumulate",
-        "n": 2376,
+        "n": 2377,
         "pct_positive": 0.686,
         "median_fwd_pct": 4.04
       }
@@ -34,7 +34,7 @@
     "12-month": {
       "dont_chase": {
         "label": "Near its 12-month high (context)",
-        "n": 2191,
+        "n": 2192,
         "pct_positive": 0.844,
         "median_fwd_pct": 19.76
       },
@@ -47,15 +47,15 @@
     }
   },
   "live": {
-    "recorded_days": 72,
+    "recorded_days": 73,
     "matured_days": 0,
     "summary": {
       "3-month": {
         "accumulate": {
           "label": "Reasonable to accumulate",
-          "n": 9,
+          "n": 10,
           "pct_positive": 0.0,
-          "median_fwd_pct": -22.2
+          "median_fwd_pct": -21.11
         }
       }
     }
@@ -63,8 +63,18 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "price": 111954.88,
+      "price": 111009.35,
       "valuation_pct": 0.04,
+      "posture": "accumulate",
+      "phase": "live",
+      "band_downside_pct": -6.52,
+      "band_median_pct": 5.74,
+      "band_upside_pct": 24.59
+    },
+    {
+      "date": "2026-12-03",
+      "price": 112733.55,
+      "valuation_pct": 0.044,
       "posture": "accumulate",
       "phase": "live",
       "band_downside_pct": -6.51,
@@ -1319,7 +1329,11 @@
       "phase": "backfill",
       "band_downside_pct": -5.72,
       "band_median_pct": 6.12,
-      "band_upside_pct": 24.74
+      "band_upside_pct": 24.74,
+      "fwd_return_pct": -17.43,
+      "positive": false,
+      "within_band": false,
+      "vs_median": "below"
     },
     {
       "date": "2026-06-04",
@@ -1330,7 +1344,7 @@
       "band_downside_pct": -5.72,
       "band_median_pct": 6.11,
       "band_upside_pct": 24.74,
-      "fwd_return_pct": -19.31,
+      "fwd_return_pct": -18.75,
       "positive": false,
       "within_band": false,
       "vs_median": "below"
@@ -2059,20 +2073,6 @@
       "band_median_pct": 5.95,
       "band_upside_pct": 24.52,
       "fwd_return_pct": -1.47,
-      "positive": false,
-      "within_band": true,
-      "vs_median": "below"
-    },
-    {
-      "date": "2026-03-19",
-      "price": 138076.48,
-      "valuation_pct": 0.841,
-      "posture": "accumulate",
-      "phase": "backfill",
-      "band_downside_pct": -5.76,
-      "band_median_pct": 5.94,
-      "band_upside_pct": 24.5,
-      "fwd_return_pct": -1.3,
       "positive": false,
       "within_band": true,
       "vs_median": "below"
