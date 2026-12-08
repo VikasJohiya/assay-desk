@@ -6,13 +6,13 @@
     "3-month": {
       "dont_chase": {
         "label": "Near its 12-month high (context)",
-        "n": 2274,
+        "n": 2272,
         "pct_positive": 0.706,
-        "median_fwd_pct": 3.91
+        "median_fwd_pct": 3.89
       },
       "accumulate": {
         "label": "Reasonable to accumulate",
-        "n": 2440,
+        "n": 2442,
         "pct_positive": 0.635,
         "median_fwd_pct": 2.05
       }
@@ -20,23 +20,23 @@
     "6-month": {
       "dont_chase": {
         "label": "Near its 12-month high (context)",
-        "n": 2274,
+        "n": 2272,
         "pct_positive": 0.77,
-        "median_fwd_pct": 7.79
+        "median_fwd_pct": 7.77
       },
       "accumulate": {
         "label": "Reasonable to accumulate",
-        "n": 2377,
+        "n": 2379,
         "pct_positive": 0.686,
-        "median_fwd_pct": 4.04
+        "median_fwd_pct": 4.03
       }
     },
     "12-month": {
       "dont_chase": {
         "label": "Near its 12-month high (context)",
         "n": 2192,
-        "pct_positive": 0.844,
-        "median_fwd_pct": 19.76
+        "pct_positive": 0.843,
+        "median_fwd_pct": 19.75
       },
       "accumulate": {
         "label": "Reasonable to accumulate",
@@ -47,27 +47,47 @@
     }
   },
   "live": {
-    "recorded_days": 73,
+    "recorded_days": 75,
     "matured_days": 0,
     "summary": {
       "3-month": {
         "accumulate": {
           "label": "Reasonable to accumulate",
-          "n": 10,
+          "n": 12,
           "pct_positive": 0.0,
-          "median_fwd_pct": -21.11
+          "median_fwd_pct": -19.92
         }
       }
     }
   },
   "recent": [
     {
+      "date": "2026-12-08",
+      "price": 113340.87,
+      "valuation_pct": 0.056,
+      "posture": "accumulate",
+      "phase": "live",
+      "band_downside_pct": -6.52,
+      "band_median_pct": 5.74,
+      "band_upside_pct": 24.59
+    },
+    {
+      "date": "2026-12-07",
+      "price": 113133.4,
+      "valuation_pct": 0.052,
+      "posture": "accumulate",
+      "phase": "live",
+      "band_downside_pct": -6.52,
+      "band_median_pct": 5.74,
+      "band_upside_pct": 24.59
+    },
+    {
       "date": "2026-12-04",
       "price": 112209.14,
       "valuation_pct": 0.04,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.52,
+      "band_downside_pct": -6.51,
       "band_median_pct": 5.74,
       "band_upside_pct": 24.59
     },
@@ -97,8 +117,8 @@
       "valuation_pct": 0.016,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.48,
-      "band_median_pct": 5.74,
+      "band_downside_pct": -6.46,
+      "band_median_pct": 5.75,
       "band_upside_pct": 24.59
     },
     {
@@ -108,7 +128,7 @@
       "posture": "accumulate",
       "phase": "live",
       "band_downside_pct": -6.46,
-      "band_median_pct": 5.74,
+      "band_median_pct": 5.75,
       "band_upside_pct": 24.59
     },
     {
@@ -117,7 +137,7 @@
       "valuation_pct": 0.016,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.46,
+      "band_downside_pct": -6.44,
       "band_median_pct": 5.75,
       "band_upside_pct": 24.59
     },
@@ -157,7 +177,7 @@
       "valuation_pct": 0.004,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.44,
+      "band_downside_pct": -6.41,
       "band_median_pct": 5.75,
       "band_upside_pct": 24.59
     },
@@ -167,9 +187,9 @@
       "valuation_pct": 0.004,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.41,
-      "band_median_pct": 5.75,
-      "band_upside_pct": 24.59
+      "band_downside_pct": -6.4,
+      "band_median_pct": 5.76,
+      "band_upside_pct": 24.62
     },
     {
       "date": "2026-11-18",
@@ -178,8 +198,8 @@
       "posture": "accumulate",
       "phase": "live",
       "band_downside_pct": -6.4,
-      "band_median_pct": 5.75,
-      "band_upside_pct": 24.59
+      "band_median_pct": 5.76,
+      "band_upside_pct": 24.62
     },
     {
       "date": "2026-11-17",
@@ -197,7 +217,7 @@
       "valuation_pct": 0.024,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.37,
+      "band_downside_pct": -6.36,
       "band_median_pct": 5.76,
       "band_upside_pct": 24.62
     },
@@ -208,7 +228,7 @@
       "posture": "accumulate",
       "phase": "live",
       "band_downside_pct": -6.36,
-      "band_median_pct": 5.76,
+      "band_median_pct": 5.77,
       "band_upside_pct": 24.62
     },
     {
@@ -217,8 +237,8 @@
       "valuation_pct": 0.028,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.36,
-      "band_median_pct": 5.76,
+      "band_downside_pct": -6.34,
+      "band_median_pct": 5.77,
       "band_upside_pct": 24.62
     },
     {
@@ -227,7 +247,7 @@
       "valuation_pct": 0.06,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.34,
+      "band_downside_pct": -6.33,
       "band_median_pct": 5.77,
       "band_upside_pct": 24.62
     },
@@ -237,7 +257,7 @@
       "valuation_pct": 0.075,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.33,
+      "band_downside_pct": -6.3,
       "band_median_pct": 5.77,
       "band_upside_pct": 24.62
     },
@@ -267,9 +287,9 @@
       "valuation_pct": 0.19,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.3,
+      "band_downside_pct": -6.29,
       "band_median_pct": 5.77,
-      "band_upside_pct": 24.62
+      "band_upside_pct": 24.63
     },
     {
       "date": "2026-11-04",
@@ -279,7 +299,7 @@
       "phase": "live",
       "band_downside_pct": -6.29,
       "band_median_pct": 5.77,
-      "band_upside_pct": 24.62
+      "band_upside_pct": 24.63
     },
     {
       "date": "2026-11-03",
@@ -288,7 +308,7 @@
       "posture": "accumulate",
       "phase": "live",
       "band_downside_pct": -6.27,
-      "band_median_pct": 5.77,
+      "band_median_pct": 5.78,
       "band_upside_pct": 24.63
     },
     {
@@ -298,7 +318,7 @@
       "posture": "accumulate",
       "phase": "live",
       "band_downside_pct": -6.27,
-      "band_median_pct": 5.77,
+      "band_median_pct": 5.78,
       "band_upside_pct": 24.63
     },
     {
@@ -307,7 +327,7 @@
       "valuation_pct": 0.071,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.27,
+      "band_downside_pct": -6.26,
       "band_median_pct": 5.78,
       "band_upside_pct": 24.63
     },
@@ -317,7 +337,7 @@
       "valuation_pct": 0.147,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.26,
+      "band_downside_pct": -6.25,
       "band_median_pct": 5.78,
       "band_upside_pct": 24.63
     },
@@ -327,8 +347,8 @@
       "valuation_pct": 0.155,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.25,
-      "band_median_pct": 5.78,
+      "band_downside_pct": -6.24,
+      "band_median_pct": 5.79,
       "band_upside_pct": 24.63
     },
     {
@@ -337,8 +357,8 @@
       "valuation_pct": 0.187,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.24,
-      "band_median_pct": 5.78,
+      "band_downside_pct": -6.23,
+      "band_median_pct": 5.79,
       "band_upside_pct": 24.63
     },
     {
@@ -348,7 +368,7 @@
       "posture": "accumulate",
       "phase": "live",
       "band_downside_pct": -6.23,
-      "band_median_pct": 5.79,
+      "band_median_pct": 5.8,
       "band_upside_pct": 24.63
     },
     {
@@ -357,8 +377,8 @@
       "valuation_pct": 0.115,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.23,
-      "band_median_pct": 5.79,
+      "band_downside_pct": -6.21,
+      "band_median_pct": 5.8,
       "band_upside_pct": 24.63
     },
     {
@@ -367,9 +387,9 @@
       "valuation_pct": 0.159,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.21,
-      "band_median_pct": 5.8,
-      "band_upside_pct": 24.63
+      "band_downside_pct": -6.2,
+      "band_median_pct": 5.81,
+      "band_upside_pct": 24.64
     },
     {
       "date": "2026-10-21",
@@ -378,8 +398,8 @@
       "posture": "accumulate",
       "phase": "live",
       "band_downside_pct": -6.2,
-      "band_median_pct": 5.8,
-      "band_upside_pct": 24.63
+      "band_median_pct": 5.83,
+      "band_upside_pct": 24.64
     },
     {
       "date": "2026-10-20",
@@ -388,7 +408,7 @@
       "posture": "accumulate",
       "phase": "live",
       "band_downside_pct": -6.19,
-      "band_median_pct": 5.81,
+      "band_median_pct": 5.83,
       "band_upside_pct": 24.64
     },
     {
@@ -397,8 +417,8 @@
       "valuation_pct": 0.31,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.19,
-      "band_median_pct": 5.83,
+      "band_downside_pct": -6.18,
+      "band_median_pct": 5.84,
       "band_upside_pct": 24.64
     },
     {
@@ -407,8 +427,8 @@
       "valuation_pct": 0.313,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.18,
-      "band_median_pct": 5.83,
+      "band_downside_pct": -6.16,
+      "band_median_pct": 5.85,
       "band_upside_pct": 24.64
     },
     {
@@ -417,8 +437,8 @@
       "valuation_pct": 0.29,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.16,
-      "band_median_pct": 5.84,
+      "band_downside_pct": -6.15,
+      "band_median_pct": 5.85,
       "band_upside_pct": 24.64
     },
     {
@@ -427,7 +447,7 @@
       "valuation_pct": 0.242,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.15,
+      "band_downside_pct": -6.14,
       "band_median_pct": 5.85,
       "band_upside_pct": 24.64
     },
@@ -437,8 +457,8 @@
       "valuation_pct": 0.337,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.14,
-      "band_median_pct": 5.85,
+      "band_downside_pct": -6.13,
+      "band_median_pct": 5.86,
       "band_upside_pct": 24.64
     },
     {
@@ -448,7 +468,7 @@
       "posture": "accumulate",
       "phase": "live",
       "band_downside_pct": -6.13,
-      "band_median_pct": 5.85,
+      "band_median_pct": 5.86,
       "band_upside_pct": 24.64
     },
     {
@@ -457,7 +477,7 @@
       "valuation_pct": 0.429,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.13,
+      "band_downside_pct": -6.11,
       "band_median_pct": 5.86,
       "band_upside_pct": 24.64
     },
@@ -467,7 +487,7 @@
       "valuation_pct": 0.401,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.11,
+      "band_downside_pct": -6.1,
       "band_median_pct": 5.86,
       "band_upside_pct": 24.64
     },
@@ -488,7 +508,7 @@
       "posture": "accumulate",
       "phase": "live",
       "band_downside_pct": -6.1,
-      "band_median_pct": 5.86,
+      "band_median_pct": 5.87,
       "band_upside_pct": 24.64
     },
     {
@@ -497,8 +517,8 @@
       "valuation_pct": 0.373,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.1,
-      "band_median_pct": 5.86,
+      "band_downside_pct": -6.08,
+      "band_median_pct": 5.87,
       "band_upside_pct": 24.64
     },
     {
@@ -507,7 +527,7 @@
       "valuation_pct": 0.377,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.09,
+      "band_downside_pct": -6.08,
       "band_median_pct": 5.87,
       "band_upside_pct": 24.64
     },
@@ -517,7 +537,7 @@
       "valuation_pct": 0.417,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.08,
+      "band_downside_pct": -6.07,
       "band_median_pct": 5.87,
       "band_upside_pct": 24.64
     },
@@ -527,7 +547,7 @@
       "valuation_pct": 0.405,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.08,
+      "band_downside_pct": -6.05,
       "band_median_pct": 5.87,
       "band_upside_pct": 24.64
     },
@@ -537,7 +557,7 @@
       "valuation_pct": 0.405,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.07,
+      "band_downside_pct": -6.05,
       "band_median_pct": 5.87,
       "band_upside_pct": 24.64
     },
@@ -547,7 +567,7 @@
       "valuation_pct": 0.385,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.07,
+      "band_downside_pct": -6.05,
       "band_median_pct": 5.87,
       "band_upside_pct": 24.64
     },
@@ -557,8 +577,8 @@
       "valuation_pct": 0.484,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.07,
-      "band_median_pct": 5.87,
+      "band_downside_pct": -6.05,
+      "band_median_pct": 5.88,
       "band_upside_pct": 24.64
     },
     {
@@ -567,9 +587,9 @@
       "valuation_pct": 0.464,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.07,
-      "band_median_pct": 5.87,
-      "band_upside_pct": 24.64
+      "band_downside_pct": -6.05,
+      "band_median_pct": 5.88,
+      "band_upside_pct": 24.65
     },
     {
       "date": "2026-09-23",
@@ -577,9 +597,9 @@
       "valuation_pct": 0.468,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.07,
+      "band_downside_pct": -6.05,
       "band_median_pct": 5.88,
-      "band_upside_pct": 24.64
+      "band_upside_pct": 24.65
     },
     {
       "date": "2026-09-22",
@@ -587,8 +607,8 @@
       "valuation_pct": 0.528,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.07,
-      "band_median_pct": 5.88,
+      "band_downside_pct": -6.05,
+      "band_median_pct": 5.89,
       "band_upside_pct": 24.65
     },
     {
@@ -597,8 +617,8 @@
       "valuation_pct": 0.536,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.08,
-      "band_median_pct": 5.88,
+      "band_downside_pct": -6.05,
+      "band_median_pct": 5.89,
       "band_upside_pct": 24.65
     },
     {
@@ -607,7 +627,7 @@
       "valuation_pct": 0.587,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.08,
+      "band_downside_pct": -6.05,
       "band_median_pct": 5.89,
       "band_upside_pct": 24.65
     },
@@ -617,8 +637,8 @@
       "valuation_pct": 0.548,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.08,
-      "band_median_pct": 5.89,
+      "band_downside_pct": -6.05,
+      "band_median_pct": 5.9,
       "band_upside_pct": 24.65
     },
     {
@@ -627,8 +647,8 @@
       "valuation_pct": 0.563,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.07,
-      "band_median_pct": 5.89,
+      "band_downside_pct": -6.05,
+      "band_median_pct": 5.9,
       "band_upside_pct": 24.65
     },
     {
@@ -637,7 +657,7 @@
       "valuation_pct": 0.512,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.05,
+      "band_downside_pct": -6.04,
       "band_median_pct": 5.9,
       "band_upside_pct": 24.65
     },
@@ -647,7 +667,7 @@
       "valuation_pct": 0.524,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.05,
+      "band_downside_pct": -6.03,
       "band_median_pct": 5.9,
       "band_upside_pct": 24.65
     },
@@ -657,8 +677,8 @@
       "valuation_pct": 0.567,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.04,
-      "band_median_pct": 5.9,
+      "band_downside_pct": -6.02,
+      "band_median_pct": 5.91,
       "band_upside_pct": 24.65
     },
     {
@@ -667,9 +687,9 @@
       "valuation_pct": 0.567,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.03,
-      "band_median_pct": 5.9,
-      "band_upside_pct": 24.65
+      "band_downside_pct": -6.01,
+      "band_median_pct": 5.92,
+      "band_upside_pct": 24.66
     },
     {
       "date": "2026-09-09",
@@ -677,9 +697,9 @@
       "valuation_pct": 0.591,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.02,
-      "band_median_pct": 5.91,
-      "band_upside_pct": 24.65
+      "band_downside_pct": -6.01,
+      "band_median_pct": 5.93,
+      "band_upside_pct": 24.66
     },
     {
       "date": "2026-09-08",
@@ -687,8 +707,8 @@
       "valuation_pct": 0.563,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.01,
-      "band_median_pct": 5.92,
+      "band_downside_pct": -6.0,
+      "band_median_pct": 5.94,
       "band_upside_pct": 24.66
     },
     {
@@ -697,8 +717,8 @@
       "valuation_pct": 0.575,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.01,
-      "band_median_pct": 5.93,
+      "band_downside_pct": -5.99,
+      "band_median_pct": 5.95,
       "band_upside_pct": 24.66
     },
     {
@@ -707,8 +727,8 @@
       "valuation_pct": 0.623,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -6.0,
-      "band_median_pct": 5.94,
+      "band_downside_pct": -5.97,
+      "band_median_pct": 5.95,
       "band_upside_pct": 24.66
     },
     {
@@ -717,8 +737,8 @@
       "valuation_pct": 0.552,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -5.99,
-      "band_median_pct": 5.95,
+      "band_downside_pct": -5.9,
+      "band_median_pct": 5.96,
       "band_upside_pct": 24.66
     },
     {
@@ -727,8 +747,8 @@
       "valuation_pct": 0.556,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -5.97,
-      "band_median_pct": 5.95,
+      "band_downside_pct": -5.9,
+      "band_median_pct": 5.96,
       "band_upside_pct": 24.66
     },
     {
@@ -737,8 +757,8 @@
       "valuation_pct": 0.607,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -5.9,
-      "band_median_pct": 5.96,
+      "band_downside_pct": -5.87,
+      "band_median_pct": 5.97,
       "band_upside_pct": 24.66
     },
     {
@@ -747,8 +767,8 @@
       "valuation_pct": 0.663,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -5.9,
-      "band_median_pct": 5.96,
+      "band_downside_pct": -5.86,
+      "band_median_pct": 5.97,
       "band_upside_pct": 24.66
     },
     {
@@ -757,7 +777,7 @@
       "valuation_pct": 0.79,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -5.87,
+      "band_downside_pct": -5.86,
       "band_median_pct": 5.97,
       "band_upside_pct": 24.66
     },
@@ -767,9 +787,9 @@
       "valuation_pct": 0.782,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -5.87,
+      "band_downside_pct": -5.86,
       "band_median_pct": 5.97,
-      "band_upside_pct": 24.66
+      "band_upside_pct": 24.69
     },
     {
       "date": "2026-08-25",
@@ -779,7 +799,7 @@
       "phase": "live",
       "band_downside_pct": -5.86,
       "band_median_pct": 5.97,
-      "band_upside_pct": 24.66
+      "band_upside_pct": 24.69
     },
     {
       "date": "2026-08-24",
@@ -787,7 +807,7 @@
       "valuation_pct": 0.849,
       "posture": "accumulate",
       "phase": "live",
-      "band_downside_pct": -5.86,
+      "band_downside_pct": -5.85,
       "band_median_pct": 5.97,
       "band_upside_pct": 24.69
     },
@@ -797,8 +817,8 @@
       "valuation_pct": 0.837,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.86,
-      "band_median_pct": 5.97,
+      "band_downside_pct": -5.85,
+      "band_median_pct": 5.98,
       "band_upside_pct": 24.69
     },
     {
@@ -807,8 +827,8 @@
       "valuation_pct": 0.746,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.86,
-      "band_median_pct": 5.97,
+      "band_downside_pct": -5.85,
+      "band_median_pct": 5.98,
       "band_upside_pct": 24.69
     },
     {
@@ -817,7 +837,7 @@
       "valuation_pct": 0.698,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.86,
+      "band_downside_pct": -5.85,
       "band_median_pct": 5.98,
       "band_upside_pct": 24.69
     },
@@ -827,7 +847,7 @@
       "valuation_pct": 0.623,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.86,
+      "band_downside_pct": -5.85,
       "band_median_pct": 5.98,
       "band_upside_pct": 24.69
     },
@@ -837,7 +857,7 @@
       "valuation_pct": 0.655,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.86,
+      "band_downside_pct": -5.85,
       "band_median_pct": 5.98,
       "band_upside_pct": 24.69
     },
@@ -847,8 +867,8 @@
       "valuation_pct": 0.627,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.86,
-      "band_median_pct": 5.98,
+      "band_downside_pct": -5.85,
+      "band_median_pct": 5.99,
       "band_upside_pct": 24.69
     },
     {
@@ -857,8 +877,8 @@
       "valuation_pct": 0.627,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.86,
-      "band_median_pct": 5.98,
+      "band_downside_pct": -5.85,
+      "band_median_pct": 5.99,
       "band_upside_pct": 24.69
     },
     {
@@ -867,33 +887,13 @@
       "valuation_pct": 0.643,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.85,
-      "band_median_pct": 5.99,
-      "band_upside_pct": 24.69
-    },
-    {
-      "date": "2026-08-11",
-      "price": 136187.89,
-      "valuation_pct": 0.635,
-      "posture": "accumulate",
-      "phase": "backfill",
-      "band_downside_pct": -5.85,
-      "band_median_pct": 5.99,
-      "band_upside_pct": 24.69
-    },
-    {
-      "date": "2026-08-10",
-      "price": 135555.52,
-      "valuation_pct": 0.635,
-      "posture": "accumulate",
-      "phase": "backfill",
       "band_downside_pct": -5.84,
       "band_median_pct": 6.0,
       "band_upside_pct": 24.7
     },
     {
-      "date": "2026-08-07",
-      "price": 134822.15,
+      "date": "2026-08-11",
+      "price": 136187.89,
       "valuation_pct": 0.635,
       "posture": "accumulate",
       "phase": "backfill",
@@ -902,13 +902,33 @@
       "band_upside_pct": 24.7
     },
     {
+      "date": "2026-08-10",
+      "price": 135555.52,
+      "valuation_pct": 0.635,
+      "posture": "accumulate",
+      "phase": "backfill",
+      "band_downside_pct": -5.82,
+      "band_median_pct": 6.02,
+      "band_upside_pct": 24.7
+    },
+    {
+      "date": "2026-08-07",
+      "price": 134822.15,
+      "valuation_pct": 0.635,
+      "posture": "accumulate",
+      "phase": "backfill",
+      "band_downside_pct": -5.82,
+      "band_median_pct": 6.02,
+      "band_upside_pct": 24.7
+    },
+    {
       "date": "2026-08-06",
       "price": 131754.74,
       "valuation_pct": 0.579,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.84,
-      "band_median_pct": 6.02,
+      "band_downside_pct": -5.82,
+      "band_median_pct": 6.03,
       "band_upside_pct": 24.7
     },
     {
@@ -917,8 +937,8 @@
       "valuation_pct": 0.579,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.82,
-      "band_median_pct": 6.02,
+      "band_downside_pct": -5.81,
+      "band_median_pct": 6.04,
       "band_upside_pct": 24.7
     },
     {
@@ -927,8 +947,8 @@
       "valuation_pct": 0.5,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.82,
-      "band_median_pct": 6.03,
+      "band_downside_pct": -5.81,
+      "band_median_pct": 6.04,
       "band_upside_pct": 24.7
     },
     {
@@ -937,7 +957,7 @@
       "valuation_pct": 0.429,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.81,
+      "band_downside_pct": -5.8,
       "band_median_pct": 6.04,
       "band_upside_pct": 24.7
     },
@@ -947,7 +967,7 @@
       "valuation_pct": 0.476,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.81,
+      "band_downside_pct": -5.78,
       "band_median_pct": 6.04,
       "band_upside_pct": 24.7
     },
@@ -957,7 +977,7 @@
       "valuation_pct": 0.456,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.8,
+      "band_downside_pct": -5.78,
       "band_median_pct": 6.04,
       "band_upside_pct": 24.7
     },
@@ -967,9 +987,9 @@
       "valuation_pct": 0.409,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.78,
-      "band_median_pct": 6.04,
-      "band_upside_pct": 24.7
+      "band_downside_pct": -5.76,
+      "band_median_pct": 6.05,
+      "band_upside_pct": 24.71
     },
     {
       "date": "2026-07-28",
@@ -977,9 +997,9 @@
       "valuation_pct": 0.409,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.78,
-      "band_median_pct": 6.04,
-      "band_upside_pct": 24.7
+      "band_downside_pct": -5.76,
+      "band_median_pct": 6.06,
+      "band_upside_pct": 24.71
     },
     {
       "date": "2026-07-27",
@@ -988,7 +1008,7 @@
       "posture": "accumulate",
       "phase": "backfill",
       "band_downside_pct": -5.76,
-      "band_median_pct": 6.05,
+      "band_median_pct": 6.06,
       "band_upside_pct": 24.71
     },
     {
@@ -997,7 +1017,7 @@
       "valuation_pct": 0.496,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
+      "band_downside_pct": -5.74,
       "band_median_pct": 6.06,
       "band_upside_pct": 24.71
     },
@@ -1007,7 +1027,7 @@
       "valuation_pct": 0.464,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
+      "band_downside_pct": -5.74,
       "band_median_pct": 6.06,
       "band_upside_pct": 24.71
     },
@@ -1017,8 +1037,8 @@
       "valuation_pct": 0.552,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
-      "band_median_pct": 6.06,
+      "band_downside_pct": -5.72,
+      "band_median_pct": 6.07,
       "band_upside_pct": 24.71
     },
     {
@@ -1027,8 +1047,8 @@
       "valuation_pct": 0.484,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
-      "band_median_pct": 6.06,
+      "band_downside_pct": -5.72,
+      "band_median_pct": 6.07,
       "band_upside_pct": 24.71
     },
     {
@@ -1037,7 +1057,7 @@
       "valuation_pct": 0.44,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
+      "band_downside_pct": -5.72,
       "band_median_pct": 6.07,
       "band_upside_pct": 24.71
     },
@@ -1047,7 +1067,7 @@
       "valuation_pct": 0.444,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
+      "band_downside_pct": -5.69,
       "band_median_pct": 6.07,
       "band_upside_pct": 24.71
     },
@@ -1057,7 +1077,7 @@
       "valuation_pct": 0.437,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
+      "band_downside_pct": -5.68,
       "band_median_pct": 6.07,
       "band_upside_pct": 24.71
     },
@@ -1067,9 +1087,9 @@
       "valuation_pct": 0.468,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
-      "band_median_pct": 6.07,
-      "band_upside_pct": 24.71
+      "band_downside_pct": -5.65,
+      "band_median_pct": 6.08,
+      "band_upside_pct": 24.72
     },
     {
       "date": "2026-07-14",
@@ -1077,9 +1097,9 @@
       "valuation_pct": 0.48,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.68,
-      "band_median_pct": 6.07,
-      "band_upside_pct": 24.71
+      "band_downside_pct": -5.65,
+      "band_median_pct": 6.08,
+      "band_upside_pct": 24.72
     },
     {
       "date": "2026-07-13",
@@ -1087,7 +1107,7 @@
       "valuation_pct": 0.444,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.68,
+      "band_downside_pct": -5.65,
       "band_median_pct": 6.08,
       "band_upside_pct": 24.72
     },
@@ -1097,7 +1117,7 @@
       "valuation_pct": 0.48,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
+      "band_downside_pct": -5.65,
       "band_median_pct": 6.08,
       "band_upside_pct": 24.72
     },
@@ -1107,8 +1127,8 @@
       "valuation_pct": 0.512,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
-      "band_median_pct": 6.08,
+      "band_downside_pct": -5.65,
+      "band_median_pct": 6.09,
       "band_upside_pct": 24.72
     },
     {
@@ -1117,8 +1137,8 @@
       "valuation_pct": 0.484,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
-      "band_median_pct": 6.08,
+      "band_downside_pct": -5.65,
+      "band_median_pct": 6.09,
       "band_upside_pct": 24.72
     },
     {
@@ -1127,8 +1147,8 @@
       "valuation_pct": 0.524,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
-      "band_median_pct": 6.09,
+      "band_downside_pct": -5.65,
+      "band_median_pct": 6.1,
       "band_upside_pct": 24.72
     },
     {
@@ -1137,8 +1157,8 @@
       "valuation_pct": 0.536,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
-      "band_median_pct": 6.09,
+      "band_downside_pct": -5.65,
+      "band_median_pct": 6.1,
       "band_upside_pct": 24.72
     },
     {
@@ -1147,7 +1167,7 @@
       "valuation_pct": 0.508,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
+      "band_downside_pct": -5.65,
       "band_median_pct": 6.1,
       "band_upside_pct": 24.72
     },
@@ -1157,7 +1177,7 @@
       "valuation_pct": 0.484,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
+      "band_downside_pct": -5.65,
       "band_median_pct": 6.1,
       "band_upside_pct": 24.72
     },
@@ -1167,7 +1187,7 @@
       "valuation_pct": 0.472,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
+      "band_downside_pct": -5.65,
       "band_median_pct": 6.1,
       "band_upside_pct": 24.72
     },
@@ -1177,7 +1197,7 @@
       "valuation_pct": 0.468,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.68,
+      "band_downside_pct": -5.65,
       "band_median_pct": 6.1,
       "band_upside_pct": 24.72
     },
@@ -1187,7 +1207,7 @@
       "valuation_pct": 0.476,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.68,
+      "band_downside_pct": -5.65,
       "band_median_pct": 6.1,
       "band_upside_pct": 24.72
     },
@@ -1197,7 +1217,7 @@
       "valuation_pct": 0.468,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
+      "band_downside_pct": -5.65,
       "band_median_pct": 6.1,
       "band_upside_pct": 24.72
     },
@@ -1207,8 +1227,8 @@
       "valuation_pct": 0.437,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
-      "band_median_pct": 6.1,
+      "band_downside_pct": -5.65,
+      "band_median_pct": 6.11,
       "band_upside_pct": 24.72
     },
     {
@@ -1217,8 +1237,8 @@
       "valuation_pct": 0.52,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
-      "band_median_pct": 6.1,
+      "band_downside_pct": -5.65,
+      "band_median_pct": 6.11,
       "band_upside_pct": 24.72
     },
     {
@@ -1227,8 +1247,8 @@
       "valuation_pct": 0.536,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
-      "band_median_pct": 6.11,
+      "band_downside_pct": -5.65,
+      "band_median_pct": 6.12,
       "band_upside_pct": 24.72
     },
     {
@@ -1237,8 +1257,8 @@
       "valuation_pct": 0.544,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
-      "band_median_pct": 6.11,
+      "band_downside_pct": -5.65,
+      "band_median_pct": 6.12,
       "band_upside_pct": 24.72
     },
     {
@@ -1247,8 +1267,8 @@
       "valuation_pct": 0.615,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
-      "band_median_pct": 6.12,
+      "band_downside_pct": -5.65,
+      "band_median_pct": 6.13,
       "band_upside_pct": 24.72
     },
     {
@@ -1257,8 +1277,8 @@
       "valuation_pct": 0.599,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
-      "band_median_pct": 6.12,
+      "band_downside_pct": -5.65,
+      "band_median_pct": 6.13,
       "band_upside_pct": 24.72
     },
     {
@@ -1267,9 +1287,9 @@
       "valuation_pct": 0.599,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
+      "band_downside_pct": -5.65,
       "band_median_pct": 6.13,
-      "band_upside_pct": 24.72
+      "band_upside_pct": 24.74
     },
     {
       "date": "2026-06-12",
@@ -1277,9 +1297,9 @@
       "valuation_pct": 0.587,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
-      "band_median_pct": 6.12,
-      "band_upside_pct": 24.72
+      "band_downside_pct": -5.68,
+      "band_median_pct": 6.13,
+      "band_upside_pct": 24.74
     },
     {
       "date": "2026-06-11",
@@ -1287,8 +1307,8 @@
       "valuation_pct": 0.536,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.69,
-      "band_median_pct": 6.12,
+      "band_downside_pct": -5.68,
+      "band_median_pct": 6.13,
       "band_upside_pct": 24.74
     },
     {
@@ -1297,8 +1317,8 @@
       "valuation_pct": 0.548,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
-      "band_median_pct": 6.12,
+      "band_downside_pct": -5.68,
+      "band_median_pct": 6.13,
       "band_upside_pct": 24.74
     },
     {
@@ -1307,9 +1327,13 @@
       "valuation_pct": 0.591,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
+      "band_downside_pct": -5.68,
       "band_median_pct": 6.13,
-      "band_upside_pct": 24.74
+      "band_upside_pct": 24.74,
+      "fwd_return_pct": -13.75,
+      "positive": false,
+      "within_band": false,
+      "vs_median": "below"
     },
     {
       "date": "2026-06-08",
@@ -1317,9 +1341,13 @@
       "valuation_pct": 0.627,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
-      "band_median_pct": 6.12,
-      "band_upside_pct": 24.74
+      "band_downside_pct": -5.68,
+      "band_median_pct": 6.13,
+      "band_upside_pct": 24.74,
+      "fwd_return_pct": -15.72,
+      "positive": false,
+      "within_band": false,
+      "vs_median": "below"
     },
     {
       "date": "2026-06-05",
@@ -1327,8 +1355,8 @@
       "valuation_pct": 0.631,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
-      "band_median_pct": 6.12,
+      "band_downside_pct": -5.68,
+      "band_median_pct": 6.13,
       "band_upside_pct": 24.74,
       "fwd_return_pct": -16.54,
       "positive": false,
@@ -1341,8 +1369,8 @@
       "valuation_pct": 0.679,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
-      "band_median_pct": 6.11,
+      "band_downside_pct": -5.68,
+      "band_median_pct": 6.12,
       "band_upside_pct": 24.74,
       "fwd_return_pct": -18.75,
       "positive": false,
@@ -1355,8 +1383,8 @@
       "valuation_pct": 0.671,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
-      "band_median_pct": 6.11,
+      "band_downside_pct": -5.68,
+      "band_median_pct": 6.12,
       "band_upside_pct": 24.74,
       "fwd_return_pct": -20.74,
       "positive": false,
@@ -1369,8 +1397,8 @@
       "valuation_pct": 0.675,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
-      "band_median_pct": 6.1,
+      "band_downside_pct": -5.68,
+      "band_median_pct": 6.11,
       "band_upside_pct": 24.74,
       "fwd_return_pct": -22.26,
       "positive": false,
@@ -1383,8 +1411,8 @@
       "valuation_pct": 0.679,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
-      "band_median_pct": 6.1,
+      "band_downside_pct": -5.68,
+      "band_median_pct": 6.11,
       "band_upside_pct": 24.74,
       "fwd_return_pct": -20.83,
       "positive": false,
@@ -1397,7 +1425,7 @@
       "valuation_pct": 0.774,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
+      "band_downside_pct": -5.69,
       "band_median_pct": 6.1,
       "band_upside_pct": 24.74,
       "fwd_return_pct": -23.73,
@@ -1411,7 +1439,7 @@
       "valuation_pct": 0.694,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
+      "band_downside_pct": -5.69,
       "band_median_pct": 6.1,
       "band_upside_pct": 24.74,
       "fwd_return_pct": -24.07,
@@ -1425,7 +1453,7 @@
       "valuation_pct": 0.679,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
+      "band_downside_pct": -5.69,
       "band_median_pct": 6.1,
       "band_upside_pct": 24.74,
       "fwd_return_pct": -22.54,
@@ -1439,7 +1467,7 @@
       "valuation_pct": 0.69,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
+      "band_downside_pct": -5.69,
       "band_median_pct": 6.1,
       "band_upside_pct": 24.74,
       "fwd_return_pct": -21.63,
@@ -1453,7 +1481,7 @@
       "valuation_pct": 0.718,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
+      "band_downside_pct": -5.69,
       "band_median_pct": 6.1,
       "band_upside_pct": 24.74,
       "fwd_return_pct": -24.61,
@@ -1467,7 +1495,7 @@
       "valuation_pct": 0.746,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
+      "band_downside_pct": -5.69,
       "band_median_pct": 6.1,
       "band_upside_pct": 24.74,
       "fwd_return_pct": -21.15,
@@ -1481,8 +1509,8 @@
       "valuation_pct": 0.75,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
-      "band_median_pct": 6.09,
+      "band_downside_pct": -5.69,
+      "band_median_pct": 6.1,
       "band_upside_pct": 24.74,
       "fwd_return_pct": -20.1,
       "positive": false,
@@ -1495,8 +1523,8 @@
       "valuation_pct": 0.742,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
-      "band_median_pct": 6.09,
+      "band_downside_pct": -5.69,
+      "band_median_pct": 6.1,
       "band_upside_pct": 24.74,
       "fwd_return_pct": -16.65,
       "positive": false,
@@ -1509,8 +1537,8 @@
       "valuation_pct": 0.758,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
-      "band_median_pct": 6.08,
+      "band_downside_pct": -5.69,
+      "band_median_pct": 6.09,
       "band_upside_pct": 24.74,
       "fwd_return_pct": -17.25,
       "positive": false,
@@ -1523,9 +1551,9 @@
       "valuation_pct": 0.754,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.72,
-      "band_median_pct": 6.08,
-      "band_upside_pct": 24.74,
+      "band_downside_pct": -5.69,
+      "band_median_pct": 6.09,
+      "band_upside_pct": 24.76,
       "fwd_return_pct": -16.3,
       "positive": false,
       "within_band": false,
@@ -1539,7 +1567,7 @@
       "phase": "backfill",
       "band_downside_pct": -5.72,
       "band_median_pct": 6.08,
-      "band_upside_pct": 24.74,
+      "band_upside_pct": 24.76,
       "fwd_return_pct": -18.82,
       "positive": false,
       "within_band": false,
@@ -1565,8 +1593,8 @@
       "valuation_pct": 0.845,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
-      "band_median_pct": 6.07,
+      "band_downside_pct": -5.72,
+      "band_median_pct": 6.08,
       "band_upside_pct": 24.76,
       "fwd_return_pct": -15.52,
       "positive": false,
@@ -1579,8 +1607,8 @@
       "valuation_pct": 0.869,
       "posture": "dont_chase",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
-      "band_median_pct": 6.07,
+      "band_downside_pct": -5.72,
+      "band_median_pct": 6.08,
       "band_upside_pct": 24.74,
       "fwd_return_pct": -14.35,
       "positive": false,
@@ -1593,7 +1621,7 @@
       "valuation_pct": 0.833,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
+      "band_downside_pct": -5.72,
       "band_median_pct": 6.07,
       "band_upside_pct": 24.74,
       "fwd_return_pct": -13.67,
@@ -1607,7 +1635,7 @@
       "valuation_pct": 0.81,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
+      "band_downside_pct": -5.72,
       "band_median_pct": 6.07,
       "band_upside_pct": 24.72,
       "fwd_return_pct": -12.44,
@@ -1621,7 +1649,7 @@
       "valuation_pct": 0.813,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
+      "band_downside_pct": -5.72,
       "band_median_pct": 6.07,
       "band_upside_pct": 24.72,
       "fwd_return_pct": -13.11,
@@ -1635,8 +1663,8 @@
       "valuation_pct": 0.766,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
-      "band_median_pct": 6.06,
+      "band_downside_pct": -5.72,
+      "band_median_pct": 6.07,
       "band_upside_pct": 24.72,
       "fwd_return_pct": -14.16,
       "positive": false,
@@ -1649,8 +1677,8 @@
       "valuation_pct": 0.75,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
-      "band_median_pct": 6.06,
+      "band_downside_pct": -5.72,
+      "band_median_pct": 6.07,
       "band_upside_pct": 24.72,
       "fwd_return_pct": -12.76,
       "positive": false,
@@ -1663,7 +1691,7 @@
       "valuation_pct": 0.79,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
+      "band_downside_pct": -5.72,
       "band_median_pct": 6.06,
       "band_upside_pct": 24.72,
       "fwd_return_pct": -15.7,
@@ -1677,7 +1705,7 @@
       "valuation_pct": 0.79,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
+      "band_downside_pct": -5.72,
       "band_median_pct": 6.06,
       "band_upside_pct": 24.72,
       "fwd_return_pct": -12.51,
@@ -1691,8 +1719,8 @@
       "valuation_pct": 0.762,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
-      "band_median_pct": 6.05,
+      "band_downside_pct": -5.72,
+      "band_median_pct": 6.06,
       "band_upside_pct": 24.72,
       "fwd_return_pct": -10.93,
       "positive": false,
@@ -1705,8 +1733,8 @@
       "valuation_pct": 0.79,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
-      "band_median_pct": 6.04,
+      "band_downside_pct": -5.72,
+      "band_median_pct": 6.06,
       "band_upside_pct": 24.72,
       "fwd_return_pct": -11.08,
       "positive": false,
@@ -1719,8 +1747,8 @@
       "valuation_pct": 0.81,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
-      "band_median_pct": 6.04,
+      "band_downside_pct": -5.72,
+      "band_median_pct": 6.05,
       "band_upside_pct": 24.72,
       "fwd_return_pct": -13.34,
       "positive": false,
@@ -1733,7 +1761,7 @@
       "valuation_pct": 0.841,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
+      "band_downside_pct": -5.72,
       "band_median_pct": 6.04,
       "band_upside_pct": 24.72,
       "fwd_return_pct": -14.92,
@@ -1747,7 +1775,7 @@
       "valuation_pct": 0.821,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
+      "band_downside_pct": -5.72,
       "band_median_pct": 6.04,
       "band_upside_pct": 24.71,
       "fwd_return_pct": -13.5,
@@ -1761,7 +1789,7 @@
       "valuation_pct": 0.837,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
+      "band_downside_pct": -5.72,
       "band_median_pct": 6.04,
       "band_upside_pct": 24.71,
       "fwd_return_pct": -12.21,
@@ -1775,8 +1803,8 @@
       "valuation_pct": 0.821,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
-      "band_median_pct": 6.03,
+      "band_downside_pct": -5.72,
+      "band_median_pct": 6.04,
       "band_upside_pct": 24.71,
       "fwd_return_pct": -11.2,
       "positive": false,
@@ -1789,8 +1817,8 @@
       "valuation_pct": 0.857,
       "posture": "dont_chase",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
-      "band_median_pct": 6.02,
+      "band_downside_pct": -5.72,
+      "band_median_pct": 6.04,
       "band_upside_pct": 24.71,
       "fwd_return_pct": -12.12,
       "positive": false,
@@ -1803,9 +1831,9 @@
       "valuation_pct": 0.893,
       "posture": "dont_chase",
       "phase": "backfill",
-      "band_downside_pct": -5.74,
-      "band_median_pct": 6.02,
-      "band_upside_pct": 24.71,
+      "band_downside_pct": -5.72,
+      "band_median_pct": 6.03,
+      "band_upside_pct": 24.72,
       "fwd_return_pct": -12.95,
       "positive": false,
       "within_band": false,
@@ -1818,8 +1846,8 @@
       "posture": "dont_chase",
       "phase": "backfill",
       "band_downside_pct": -5.74,
-      "band_median_pct": 6.01,
-      "band_upside_pct": 24.71,
+      "band_median_pct": 6.02,
+      "band_upside_pct": 24.72,
       "fwd_return_pct": -11.9,
       "positive": false,
       "within_band": false,
@@ -1832,7 +1860,7 @@
       "posture": "dont_chase",
       "phase": "backfill",
       "band_downside_pct": -5.74,
-      "band_median_pct": 6.0,
+      "band_median_pct": 6.02,
       "band_upside_pct": 24.72,
       "fwd_return_pct": -13.23,
       "positive": false,
@@ -1845,8 +1873,8 @@
       "valuation_pct": 0.877,
       "posture": "dont_chase",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
-      "band_median_pct": 5.99,
+      "band_downside_pct": -5.74,
+      "band_median_pct": 6.01,
       "band_upside_pct": 24.72,
       "fwd_return_pct": -11.91,
       "positive": false,
@@ -1859,8 +1887,8 @@
       "valuation_pct": 0.885,
       "posture": "dont_chase",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
-      "band_median_pct": 5.99,
+      "band_downside_pct": -5.74,
+      "band_median_pct": 6.0,
       "band_upside_pct": 24.71,
       "fwd_return_pct": -11.33,
       "positive": false,
@@ -1873,8 +1901,8 @@
       "valuation_pct": 0.849,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
-      "band_median_pct": 5.98,
+      "band_downside_pct": -5.74,
+      "band_median_pct": 5.99,
       "band_upside_pct": 24.7,
       "fwd_return_pct": -7.78,
       "positive": false,
@@ -1887,8 +1915,8 @@
       "valuation_pct": 0.861,
       "posture": "dont_chase",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
-      "band_median_pct": 5.98,
+      "band_downside_pct": -5.74,
+      "band_median_pct": 5.99,
       "band_upside_pct": 24.7,
       "fwd_return_pct": -9.66,
       "positive": false,
@@ -1901,7 +1929,7 @@
       "valuation_pct": 0.853,
       "posture": "dont_chase",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
+      "band_downside_pct": -5.74,
       "band_median_pct": 5.98,
       "band_upside_pct": 24.66,
       "fwd_return_pct": -9.11,
@@ -1915,7 +1943,7 @@
       "valuation_pct": 0.837,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
+      "band_downside_pct": -5.74,
       "band_median_pct": 5.98,
       "band_upside_pct": 24.65,
       "fwd_return_pct": -7.24,
@@ -1929,7 +1957,7 @@
       "valuation_pct": 0.837,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
+      "band_downside_pct": -5.74,
       "band_median_pct": 5.98,
       "band_upside_pct": 24.64,
       "fwd_return_pct": -7.9,
@@ -1943,8 +1971,8 @@
       "valuation_pct": 0.841,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
-      "band_median_pct": 5.97,
+      "band_downside_pct": -5.74,
+      "band_median_pct": 5.98,
       "band_upside_pct": 24.64,
       "fwd_return_pct": -7.95,
       "positive": false,
@@ -1957,9 +1985,9 @@
       "valuation_pct": 0.865,
       "posture": "dont_chase",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
-      "band_median_pct": 5.97,
-      "band_upside_pct": 24.62,
+      "band_downside_pct": -5.74,
+      "band_median_pct": 5.98,
+      "band_upside_pct": 24.64,
       "fwd_return_pct": -9.31,
       "positive": false,
       "within_band": false,
@@ -1971,7 +1999,7 @@
       "valuation_pct": 0.845,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
+      "band_downside_pct": -5.74,
       "band_median_pct": 5.97,
       "band_upside_pct": 24.62,
       "fwd_return_pct": -7.56,
@@ -1985,7 +2013,7 @@
       "valuation_pct": 0.833,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
+      "band_downside_pct": -5.74,
       "band_median_pct": 5.97,
       "band_upside_pct": 24.59,
       "fwd_return_pct": -5.99,
@@ -1999,7 +2027,7 @@
       "valuation_pct": 0.825,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
+      "band_downside_pct": -5.74,
       "band_median_pct": 5.97,
       "band_upside_pct": 24.59,
       "fwd_return_pct": -5.57,
@@ -2013,7 +2041,7 @@
       "valuation_pct": 0.806,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
+      "band_downside_pct": -5.74,
       "band_median_pct": 5.97,
       "band_upside_pct": 24.55,
       "fwd_return_pct": 0.27,
@@ -2027,8 +2055,8 @@
       "valuation_pct": 0.837,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
-      "band_median_pct": 5.96,
+      "band_downside_pct": -5.74,
+      "band_median_pct": 5.97,
       "band_upside_pct": 24.55,
       "fwd_return_pct": -3.72,
       "positive": false,
@@ -2041,39 +2069,11 @@
       "valuation_pct": 0.806,
       "posture": "accumulate",
       "phase": "backfill",
-      "band_downside_pct": -5.76,
-      "band_median_pct": 5.96,
+      "band_downside_pct": -5.74,
+      "band_median_pct": 5.97,
       "band_upside_pct": 24.53,
       "fwd_return_pct": 0.73,
       "positive": true,
-      "within_band": true,
-      "vs_median": "below"
-    },
-    {
-      "date": "2026-03-23",
-      "price": 133047.75,
-      "valuation_pct": 0.81,
-      "posture": "accumulate",
-      "phase": "backfill",
-      "band_downside_pct": -5.76,
-      "band_median_pct": 5.95,
-      "band_upside_pct": 24.53,
-      "fwd_return_pct": 1.2,
-      "positive": true,
-      "within_band": true,
-      "vs_median": "below"
-    },
-    {
-      "date": "2026-03-20",
-      "price": 136911.45,
-      "valuation_pct": 0.833,
-      "posture": "accumulate",
-      "phase": "backfill",
-      "band_downside_pct": -5.76,
-      "band_median_pct": 5.95,
-      "band_upside_pct": 24.52,
-      "fwd_return_pct": -1.47,
-      "positive": false,
       "within_band": true,
       "vs_median": "below"
     }
