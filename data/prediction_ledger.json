@@ -1,21 +1,5 @@
 [
   {
-    "target_date": "2025-12-15",
-    "horizon": 1,
-    "made_at": "",
-    "cutoff": "",
-    "direction": "up",
-    "confidence": 0.66,
-    "prob_up": 0.66,
-    "mag_low": null,
-    "mag_high": null,
-    "reasoning": [],
-    "actual_pct": 0.159,
-    "actual_dir": "up",
-    "hit": true,
-    "graded_at": ""
-  },
-  {
     "target_date": "2025-12-16",
     "horizon": 1,
     "made_at": "",
@@ -107,22 +91,6 @@
     "mag_high": null,
     "reasoning": [],
     "actual_pct": 0.812,
-    "actual_dir": "up",
-    "hit": true,
-    "graded_at": ""
-  },
-  {
-    "target_date": "2025-12-23",
-    "horizon": 5,
-    "made_at": "",
-    "cutoff": "",
-    "direction": "up",
-    "confidence": 0.57,
-    "prob_up": 0.57,
-    "mag_low": null,
-    "mag_high": null,
-    "reasoning": [],
-    "actual_pct": 4.002,
     "actual_dir": "up",
     "hit": true,
     "graded_at": ""
@@ -7786,7 +7754,7 @@
     "mag_low": null,
     "mag_high": null,
     "reasoning": [],
-    "actual_pct": 0.447,
+    "actual_pct": 0.325,
     "actual_dir": "up",
     "hit": true,
     "graded_at": ""
@@ -7802,9 +7770,41 @@
     "mag_low": null,
     "mag_high": null,
     "reasoning": [],
-    "actual_pct": 4.796,
+    "actual_pct": 4.67,
     "actual_dir": "up",
     "hit": false,
+    "graded_at": ""
+  },
+  {
+    "target_date": "2026-12-09",
+    "horizon": 1,
+    "made_at": "",
+    "cutoff": "",
+    "direction": "up",
+    "confidence": 0.59,
+    "prob_up": 0.59,
+    "mag_low": null,
+    "mag_high": null,
+    "reasoning": [],
+    "actual_pct": 0.042,
+    "actual_dir": "up",
+    "hit": true,
+    "graded_at": ""
+  },
+  {
+    "target_date": "2026-12-09",
+    "horizon": 5,
+    "made_at": "",
+    "cutoff": "",
+    "direction": "up",
+    "confidence": 0.6,
+    "prob_up": 0.6,
+    "mag_low": null,
+    "mag_high": null,
+    "reasoning": [],
+    "actual_pct": 3.24,
+    "actual_dir": "up",
+    "hit": true,
     "graded_at": ""
   }
 ]
