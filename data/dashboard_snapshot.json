@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T17:26:35+00:00",
+    "generated_at": "2026-12-10T15:00:07+00:00",
     "window": {
-      "start": "2025-12-09",
-      "end": "2026-12-09"
+      "start": "2025-12-10",
+      "end": "2026-12-10"
     },
     "leak_window": {
-      "start": "2026-10-25",
-      "end": "2026-12-09"
+      "start": "2026-10-26",
+      "end": "2026-12-10"
     },
-    "as_of_date": "2026-12-09",
-    "forecast_cutoff": "2026-12-09T00:00:00Z",
+    "as_of_date": "2026-12-10",
+    "forecast_cutoff": "2026-12-10T00:00:00Z",
     "phase": "Phase 1 \u2014 ingestion pipeline (prices + US signals)",
     "disclaimer": "Decision-support tool, not financial advice. Forecasts come from a transparent model (content-v2) with prior-specified weights, not fitted, evaluated out-of-sample over a full year \u2014 every number is computed and measured, never invented. Reading signal content (FOMC rate decisions, buyback size) barely moved accuracy and still does NOT beat a naive always-up baseline on either horizon: public policy is priced in. The value here is transparent reasoning, not a validated market-beating edge. Do not act on it as a trading signal."
   },
@@ -29,17 +29,17 @@
     }
   },
   "latest_price": {
-    "date": "2026-12-09",
-    "usd_gold_close": 3807.6,
-    "usd_gold_change_pct": 0.2765,
+    "date": "2026-12-10",
+    "usd_gold_close": 3798.3,
+    "usd_gold_change_pct": -0.0921,
     "usd_gold_instrument": "COMEX front-month gold futures close",
     "usd_gold_source": "Yahoo:GC=F",
     "mcx_inr_gold_close": null,
     "mcx_inr_gold_change_pct": null,
     "mcx_inr_gold_null_reason": "no-free-MCX-feed",
-    "usd_inr_rate": 92.427,
+    "usd_inr_rate": 92.657,
     "usd_inr_source": "Yahoo:USDINR=X",
-    "usd_gold_inr_equiv": 351925.06,
+    "usd_gold_inr_equiv": 351939.08,
     "usd_gold_inr_equiv_is_derived": true,
     "usd_gold_inr_equiv_note": "DERIVED = COMEX front-month gold futures close x USD/INR spot FX rate; not a real MCX/exchange close"
   },
@@ -48,30 +48,30 @@
       "source": "Yahoo:GC=F",
       "instrument": "COMEX front-month gold futures close",
       "unit": "USD/oz",
-      "fetched_at": "2026-12-09T17:26:35+00:00"
+      "fetched_at": "2026-12-10T15:00:07+00:00"
     },
     "usd_inr": {
       "source": "Yahoo:USDINR=X",
       "instrument": "USD/INR spot FX rate",
       "unit": "INR per USD",
-      "fetched_at": "2026-12-09T17:26:35+00:00"
+      "fetched_at": "2026-12-10T15:00:07+00:00"
     }
   },
   "entry": {
     "default_basis": "INR",
     "default_horizon": "6-month",
     "USD": {
-      "as_of_price": 3807.6,
+      "as_of_price": 3800.1,
       "history_years": 20.0,
       "valuation_pct": 0.06,
-      "above_ma200_pct": -12.74,
+      "above_ma200_pct": -12.76,
       "horizons": {
         "1-month": {
           "days": 21,
           "n": 5007,
           "independent": 239,
-          "pos_pct": 0.5564,
-          "median_pct": 0.64,
+          "pos_pct": 0.5562,
+          "median_pct": 0.63,
           "downside_p10_pct": -5.12,
           "upside_p90_pct": 7.04
         },
@@ -79,7 +79,7 @@
           "days": 63,
           "n": 4965,
           "independent": 79,
-          "pos_pct": 0.6123,
+          "pos_pct": 0.6121,
           "median_pct": 2.41,
           "downside_p10_pct": -7.3,
           "upside_p90_pct": 13.82
@@ -88,7 +88,7 @@
           "days": 126,
           "n": 4902,
           "independent": 39,
-          "pos_pct": 0.6661,
+          "pos_pct": 0.6659,
           "median_pct": 5.19,
           "downside_p10_pct": -10.04,
           "upside_p90_pct": 21.03
@@ -97,7 +97,7 @@
           "days": 252,
           "n": 4776,
           "independent": 19,
-          "pos_pct": 0.6732,
+          "pos_pct": 0.6729,
           "median_pct": 8.34,
           "downside_p10_pct": -9.47,
           "upside_p90_pct": 37.62
@@ -110,10 +110,10 @@
       "unit": "USD/oz"
     },
     "INR": {
-      "as_of_price": 113146.53,
+      "as_of_price": 113204.66,
       "history_years": 20.0,
-      "valuation_pct": 0.056,
-      "above_ma200_pct": -14.76,
+      "valuation_pct": 0.063,
+      "above_ma200_pct": -14.59,
       "horizons": {
         "1-month": {
           "days": 21,
@@ -121,14 +121,14 @@
           "independent": 239,
           "pos_pct": 0.5842,
           "median_pct": 0.88,
-          "downside_p10_pct": -4.66,
+          "downside_p10_pct": -4.67,
           "upside_p90_pct": 7.6
         },
         "3-month": {
           "days": 63,
           "n": 4965,
           "independent": 79,
-          "pos_pct": 0.6693,
+          "pos_pct": 0.6691,
           "median_pct": 2.96,
           "downside_p10_pct": -6.06,
           "upside_p90_pct": 14.89
@@ -139,14 +139,14 @@
           "independent": 39,
           "pos_pct": 0.7277,
           "median_pct": 5.74,
-          "downside_p10_pct": -6.54,
+          "downside_p10_pct": -6.55,
           "upside_p90_pct": 24.59
         },
         "12-month": {
           "days": 252,
           "n": 4776,
           "independent": 19,
-          "pos_pct": 0.8019,
+          "pos_pct": 0.8017,
           "median_pct": 14.42,
           "downside_p10_pct": -6.16,
           "upside_p90_pct": 42.43
@@ -158,7 +158,7 @@
       },
       "unit": "INR/10g"
     },
-    "yield_10y_3m_chg": 0.03
+    "yield_10y_3m_chg": 0.0
   },
   "posture_ledger": {
     "primary_horizon": "6-month",
@@ -168,27 +168,27 @@
       "3-month": {
         "dont_chase": {
           "label": "Near its 12-month high (context)",
-          "n": 2271,
+          "n": 2270,
           "pct_positive": 0.705,
-          "median_fwd_pct": 3.88
+          "median_fwd_pct": 3.87
         },
         "accumulate": {
           "label": "Reasonable to accumulate",
-          "n": 2443,
+          "n": 2444,
           "pct_positive": 0.634,
-          "median_fwd_pct": 2.05
+          "median_fwd_pct": 2.04
         }
       },
       "6-month": {
         "dont_chase": {
           "label": "Near its 12-month high (context)",
-          "n": 2271,
+          "n": 2270,
           "pct_positive": 0.77,
           "median_fwd_pct": 7.75
         },
         "accumulate": {
           "label": "Reasonable to accumulate",
-          "n": 2380,
+          "n": 2381,
           "pct_positive": 0.685,
           "median_fwd_pct": 4.03
         }
@@ -209,24 +209,34 @@
       }
     },
     "live": {
-      "recorded_days": 76,
+      "recorded_days": 77,
       "matured_days": 0,
       "summary": {
         "3-month": {
           "accumulate": {
             "label": "Reasonable to accumulate",
-            "n": 13,
+            "n": 14,
             "pct_positive": 0.0,
-            "median_fwd_pct": -19.82
+            "median_fwd_pct": -19.1
           }
         }
       }
     },
     "recent": [
       {
+        "date": "2026-12-10",
+        "price": 113204.66,
+        "valuation_pct": 0.063,
+        "posture": "accumulate",
+        "phase": "live",
+        "band_downside_pct": -6.55,
+        "band_median_pct": 5.74,
+        "band_upside_pct": 24.59
+      },
+      {
         "date": "2026-12-09",
-        "price": 113146.53,
-        "valuation_pct": 0.056,
+        "price": 113115.11,
+        "valuation_pct": 0.052,
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.54,
@@ -270,7 +280,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.51,
-        "band_median_pct": 5.74,
+        "band_median_pct": 5.75,
         "band_upside_pct": 24.59
       },
       {
@@ -340,8 +350,8 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.44,
-        "band_median_pct": 5.75,
-        "band_upside_pct": 24.59
+        "band_median_pct": 5.76,
+        "band_upside_pct": 24.62
       },
       {
         "date": "2026-11-20",
@@ -349,7 +359,7 @@
         "valuation_pct": 0.004,
         "posture": "accumulate",
         "phase": "live",
-        "band_downside_pct": -6.41,
+        "band_downside_pct": -6.44,
         "band_median_pct": 5.76,
         "band_upside_pct": 24.62
       },
@@ -380,7 +390,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.37,
-        "band_median_pct": 5.76,
+        "band_median_pct": 5.77,
         "band_upside_pct": 24.62
       },
       {
@@ -441,7 +451,7 @@
         "phase": "live",
         "band_downside_pct": -6.3,
         "band_median_pct": 5.77,
-        "band_upside_pct": 24.62
+        "band_upside_pct": 24.63
       },
       {
         "date": "2026-11-06",
@@ -460,7 +470,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.3,
-        "band_median_pct": 5.77,
+        "band_median_pct": 5.78,
         "band_upside_pct": 24.63
       },
       {
@@ -500,7 +510,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.26,
-        "band_median_pct": 5.78,
+        "band_median_pct": 5.79,
         "band_upside_pct": 24.63
       },
       {
@@ -520,7 +530,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.24,
-        "band_median_pct": 5.79,
+        "band_median_pct": 5.8,
         "band_upside_pct": 24.63
       },
       {
@@ -540,8 +550,8 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.23,
-        "band_median_pct": 5.8,
-        "band_upside_pct": 24.63
+        "band_median_pct": 5.81,
+        "band_upside_pct": 24.64
       },
       {
         "date": "2026-10-23",
@@ -549,8 +559,8 @@
         "valuation_pct": 0.115,
         "posture": "accumulate",
         "phase": "live",
-        "band_downside_pct": -6.21,
-        "band_median_pct": 5.81,
+        "band_downside_pct": -6.23,
+        "band_median_pct": 5.83,
         "band_upside_pct": 24.64
       },
       {
@@ -570,7 +580,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.2,
-        "band_median_pct": 5.83,
+        "band_median_pct": 5.84,
         "band_upside_pct": 24.64
       },
       {
@@ -580,7 +590,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.19,
-        "band_median_pct": 5.84,
+        "band_median_pct": 5.85,
         "band_upside_pct": 24.64
       },
       {
@@ -610,7 +620,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.15,
-        "band_median_pct": 5.85,
+        "band_median_pct": 5.86,
         "band_upside_pct": 24.64
       },
       {
@@ -649,7 +659,7 @@
         "valuation_pct": 0.429,
         "posture": "accumulate",
         "phase": "live",
-        "band_downside_pct": -6.11,
+        "band_downside_pct": -6.13,
         "band_median_pct": 5.86,
         "band_upside_pct": 24.64
       },
@@ -660,7 +670,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.11,
-        "band_median_pct": 5.86,
+        "band_median_pct": 5.87,
         "band_upside_pct": 24.64
       },
       {
@@ -730,7 +740,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.05,
-        "band_median_pct": 5.87,
+        "band_median_pct": 5.88,
         "band_upside_pct": 24.64
       },
       {
@@ -741,7 +751,7 @@
         "phase": "live",
         "band_downside_pct": -6.05,
         "band_median_pct": 5.88,
-        "band_upside_pct": 24.64
+        "band_upside_pct": 24.65
       },
       {
         "date": "2026-09-25",
@@ -760,7 +770,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.05,
-        "band_median_pct": 5.88,
+        "band_median_pct": 5.89,
         "band_upside_pct": 24.65
       },
       {
@@ -790,7 +800,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.05,
-        "band_median_pct": 5.89,
+        "band_median_pct": 5.9,
         "band_upside_pct": 24.65
       },
       {
@@ -830,7 +840,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.04,
-        "band_median_pct": 5.9,
+        "band_median_pct": 5.91,
         "band_upside_pct": 24.65
       },
       {
@@ -840,8 +850,8 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.03,
-        "band_median_pct": 5.91,
-        "band_upside_pct": 24.65
+        "band_median_pct": 5.92,
+        "band_upside_pct": 24.66
       },
       {
         "date": "2026-09-11",
@@ -849,8 +859,8 @@
         "valuation_pct": 0.567,
         "posture": "accumulate",
         "phase": "live",
-        "band_downside_pct": -6.02,
-        "band_median_pct": 5.92,
+        "band_downside_pct": -6.03,
+        "band_median_pct": 5.93,
         "band_upside_pct": 24.66
       },
       {
@@ -860,7 +870,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.02,
-        "band_median_pct": 5.93,
+        "band_median_pct": 5.94,
         "band_upside_pct": 24.66
       },
       {
@@ -870,7 +880,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.01,
-        "band_median_pct": 5.94,
+        "band_median_pct": 5.95,
         "band_upside_pct": 24.66
       },
       {
@@ -890,7 +900,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -5.99,
-        "band_median_pct": 5.95,
+        "band_median_pct": 5.96,
         "band_upside_pct": 24.66
       },
       {
@@ -910,7 +920,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -5.9,
-        "band_median_pct": 5.96,
+        "band_median_pct": 5.97,
         "band_upside_pct": 24.66
       },
       {
@@ -941,7 +951,7 @@
         "phase": "live",
         "band_downside_pct": -5.86,
         "band_median_pct": 5.97,
-        "band_upside_pct": 24.66
+        "band_upside_pct": 24.69
       },
       {
         "date": "2026-08-27",
@@ -970,7 +980,7 @@
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -5.86,
-        "band_median_pct": 5.97,
+        "band_median_pct": 5.98,
         "band_upside_pct": 24.69
       },
       {
@@ -1020,7 +1030,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.85,
-        "band_median_pct": 5.98,
+        "band_median_pct": 5.99,
         "band_upside_pct": 24.69
       },
       {
@@ -1040,8 +1050,8 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.85,
-        "band_median_pct": 5.99,
-        "band_upside_pct": 24.69
+        "band_median_pct": 6.0,
+        "band_upside_pct": 24.7
       },
       {
         "date": "2026-08-13",
@@ -1050,7 +1060,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.85,
-        "band_median_pct": 6.0,
+        "band_median_pct": 6.01,
         "band_upside_pct": 24.7
       },
       {
@@ -1060,7 +1070,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.85,
-        "band_median_pct": 6.01,
+        "band_median_pct": 6.02,
         "band_upside_pct": 24.7
       },
       {
@@ -1080,7 +1090,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.82,
-        "band_median_pct": 6.02,
+        "band_median_pct": 6.03,
         "band_upside_pct": 24.7
       },
       {
@@ -1090,7 +1100,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.82,
-        "band_median_pct": 6.03,
+        "band_median_pct": 6.04,
         "band_upside_pct": 24.7
       },
       {
@@ -1140,8 +1150,8 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.78,
-        "band_median_pct": 6.04,
-        "band_upside_pct": 24.7
+        "band_median_pct": 6.05,
+        "band_upside_pct": 24.71
       },
       {
         "date": "2026-07-30",
@@ -1150,7 +1160,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.78,
-        "band_median_pct": 6.05,
+        "band_median_pct": 6.06,
         "band_upside_pct": 24.71
       },
       {
@@ -1190,7 +1200,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.74,
-        "band_median_pct": 6.06,
+        "band_median_pct": 6.07,
         "band_upside_pct": 24.71
       },
       {
@@ -1240,8 +1250,8 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.68,
-        "band_median_pct": 6.07,
-        "band_upside_pct": 24.71
+        "band_median_pct": 6.08,
+        "band_upside_pct": 24.72
       },
       {
         "date": "2026-07-16",
@@ -1249,7 +1259,7 @@
         "valuation_pct": 0.437,
         "posture": "accumulate",
         "phase": "backfill",
-        "band_downside_pct": -5.65,
+        "band_downside_pct": -5.68,
         "band_median_pct": 6.08,
         "band_upside_pct": 24.72
       },
@@ -1280,7 +1290,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.65,
-        "band_median_pct": 6.08,
+        "band_median_pct": 6.09,
         "band_upside_pct": 24.72
       },
       {
@@ -1300,7 +1310,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.65,
-        "band_median_pct": 6.09,
+        "band_median_pct": 6.1,
         "band_upside_pct": 24.72
       },
       {
@@ -1380,7 +1390,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.65,
-        "band_median_pct": 6.1,
+        "band_median_pct": 6.11,
         "band_upside_pct": 24.72
       },
       {
@@ -1400,7 +1410,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.65,
-        "band_median_pct": 6.11,
+        "band_median_pct": 6.12,
         "band_upside_pct": 24.72
       },
       {
@@ -1420,7 +1430,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.65,
-        "band_median_pct": 6.12,
+        "band_median_pct": 6.13,
         "band_upside_pct": 24.72
       },
       {
@@ -1441,7 +1451,7 @@
         "phase": "backfill",
         "band_downside_pct": -5.65,
         "band_median_pct": 6.13,
-        "band_upside_pct": 24.72
+        "band_upside_pct": 24.74
       },
       {
         "date": "2026-06-16",
@@ -1481,7 +1491,11 @@
         "phase": "backfill",
         "band_downside_pct": -5.65,
         "band_median_pct": 6.13,
-        "band_upside_pct": 24.74
+        "band_upside_pct": 24.74,
+        "fwd_return_pct": -10.62,
+        "positive": false,
+        "within_band": false,
+        "vs_median": "below"
       },
       {
         "date": "2026-06-10",
@@ -1492,7 +1506,7 @@
         "band_downside_pct": -5.65,
         "band_median_pct": 6.13,
         "band_upside_pct": 24.74,
-        "fwd_return_pct": -10.98,
+        "fwd_return_pct": -11.0,
         "positive": false,
         "within_band": false,
         "vs_median": "below"
@@ -1560,7 +1574,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.65,
-        "band_median_pct": 6.12,
+        "band_median_pct": 6.13,
         "band_upside_pct": 24.74,
         "fwd_return_pct": -20.74,
         "positive": false,
@@ -1573,7 +1587,7 @@
         "valuation_pct": 0.675,
         "posture": "accumulate",
         "phase": "backfill",
-        "band_downside_pct": -5.65,
+        "band_downside_pct": -5.68,
         "band_median_pct": 6.12,
         "band_upside_pct": 24.74,
         "fwd_return_pct": -22.26,
@@ -1588,7 +1602,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.68,
-        "band_median_pct": 6.11,
+        "band_median_pct": 6.12,
         "band_upside_pct": 24.74,
         "fwd_return_pct": -20.83,
         "positive": false,
@@ -1616,7 +1630,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.68,
-        "band_median_pct": 6.1,
+        "band_median_pct": 6.11,
         "band_upside_pct": 24.74,
         "fwd_return_pct": -24.07,
         "positive": false,
@@ -1701,7 +1715,7 @@
         "phase": "backfill",
         "band_downside_pct": -5.68,
         "band_median_pct": 6.1,
-        "band_upside_pct": 24.74,
+        "band_upside_pct": 24.76,
         "fwd_return_pct": -16.65,
         "positive": false,
         "within_band": false,
@@ -1713,7 +1727,7 @@
         "valuation_pct": 0.758,
         "posture": "accumulate",
         "phase": "backfill",
-        "band_downside_pct": -5.68,
+        "band_downside_pct": -5.69,
         "band_median_pct": 6.1,
         "band_upside_pct": 24.76,
         "fwd_return_pct": -17.25,
@@ -1728,7 +1742,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.69,
-        "band_median_pct": 6.09,
+        "band_median_pct": 6.1,
         "band_upside_pct": 24.76,
         "fwd_return_pct": -16.3,
         "positive": false,
@@ -1756,7 +1770,7 @@
         "posture": "dont_chase",
         "phase": "backfill",
         "band_downside_pct": -5.69,
-        "band_median_pct": 6.08,
+        "band_median_pct": 6.09,
         "band_upside_pct": 24.76,
         "fwd_return_pct": -16.58,
         "positive": false,
@@ -1812,7 +1826,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.69,
-        "band_median_pct": 6.07,
+        "band_median_pct": 6.08,
         "band_upside_pct": 24.72,
         "fwd_return_pct": -12.44,
         "positive": false,
@@ -1853,7 +1867,7 @@
         "valuation_pct": 0.75,
         "posture": "accumulate",
         "phase": "backfill",
-        "band_downside_pct": -5.69,
+        "band_downside_pct": -5.72,
         "band_median_pct": 6.07,
         "band_upside_pct": 24.72,
         "fwd_return_pct": -12.76,
@@ -1882,7 +1896,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.72,
-        "band_median_pct": 6.06,
+        "band_median_pct": 6.07,
         "band_upside_pct": 24.72,
         "fwd_return_pct": -12.51,
         "positive": false,
@@ -1938,7 +1952,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.72,
-        "band_median_pct": 6.05,
+        "band_median_pct": 6.06,
         "band_upside_pct": 24.72,
         "fwd_return_pct": -14.92,
         "positive": false,
@@ -1952,7 +1966,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.72,
-        "band_median_pct": 6.04,
+        "band_median_pct": 6.05,
         "band_upside_pct": 24.71,
         "fwd_return_pct": -13.5,
         "positive": false,
@@ -1981,7 +1995,7 @@
         "phase": "backfill",
         "band_downside_pct": -5.72,
         "band_median_pct": 6.04,
-        "band_upside_pct": 24.71,
+        "band_upside_pct": 24.72,
         "fwd_return_pct": -11.2,
         "positive": false,
         "within_band": false,
@@ -1993,7 +2007,7 @@
         "valuation_pct": 0.857,
         "posture": "dont_chase",
         "phase": "backfill",
-        "band_downside_pct": -5.72,
+        "band_downside_pct": -5.74,
         "band_median_pct": 6.04,
         "band_upside_pct": 24.72,
         "fwd_return_pct": -12.12,
@@ -2022,7 +2036,7 @@
         "posture": "dont_chase",
         "phase": "backfill",
         "band_downside_pct": -5.74,
-        "band_median_pct": 6.03,
+        "band_median_pct": 6.04,
         "band_upside_pct": 24.72,
         "fwd_return_pct": -11.9,
         "positive": false,
@@ -2036,7 +2050,7 @@
         "posture": "dont_chase",
         "phase": "backfill",
         "band_downside_pct": -5.74,
-        "band_median_pct": 6.02,
+        "band_median_pct": 6.03,
         "band_upside_pct": 24.72,
         "fwd_return_pct": -13.23,
         "positive": false,
@@ -2064,7 +2078,7 @@
         "posture": "dont_chase",
         "phase": "backfill",
         "band_downside_pct": -5.74,
-        "band_median_pct": 6.01,
+        "band_median_pct": 6.02,
         "band_upside_pct": 24.71,
         "fwd_return_pct": -11.33,
         "positive": false,
@@ -2078,7 +2092,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.74,
-        "band_median_pct": 6.0,
+        "band_median_pct": 6.01,
         "band_upside_pct": 24.7,
         "fwd_return_pct": -7.78,
         "positive": false,
@@ -2092,7 +2106,7 @@
         "posture": "dont_chase",
         "phase": "backfill",
         "band_downside_pct": -5.74,
-        "band_median_pct": 5.99,
+        "band_median_pct": 6.0,
         "band_upside_pct": 24.7,
         "fwd_return_pct": -9.66,
         "positive": false,
@@ -2120,8 +2134,8 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.74,
-        "band_median_pct": 5.98,
-        "band_upside_pct": 24.65,
+        "band_median_pct": 5.99,
+        "band_upside_pct": 24.66,
         "fwd_return_pct": -7.24,
         "positive": false,
         "within_band": false,
@@ -2190,7 +2204,7 @@
         "posture": "accumulate",
         "phase": "backfill",
         "band_downside_pct": -5.74,
-        "band_median_pct": 5.97,
+        "band_median_pct": 5.98,
         "band_upside_pct": 24.59,
         "fwd_return_pct": -5.99,
         "positive": false,
@@ -2224,43 +2238,14 @@
         "positive": true,
         "within_band": true,
         "vs_median": "below"
-      },
-      {
-        "date": "2026-03-25",
-        "price": 138016.88,
-        "valuation_pct": 0.837,
-        "posture": "accumulate",
-        "phase": "backfill",
-        "band_downside_pct": -5.74,
-        "band_median_pct": 5.97,
-        "band_upside_pct": 24.55,
-        "fwd_return_pct": -3.72,
-        "positive": false,
-        "within_band": true,
-        "vs_median": "below"
       }
     ]
   },
   "prices": [
     {
-      "date": "2025-12-09",
-      "usd_gold_close": 4236.2,
-      "usd_gold_change_pct": null,
-      "usd_gold_instrument": "COMEX front-month gold futures close",
-      "usd_gold_source": "Yahoo:GC=F",
-      "mcx_inr_gold_close": null,
-      "mcx_inr_gold_change_pct": null,
-      "mcx_inr_gold_null_reason": "no-free-MCX-feed",
-      "usd_inr_rate": 90.13,
-      "usd_inr_source": "Yahoo:USDINR=X",
-      "usd_gold_inr_equiv": 381808.71,
-      "usd_gold_inr_equiv_is_derived": true,
-      "usd_gold_inr_equiv_note": "DERIVED = COMEX front-month gold futures close x USD/INR spot FX rate; not a real MCX/exchange close"
-    },
-    {
       "date": "2025-12-10",
       "usd_gold_close": 4224.7,
-      "usd_gold_change_pct": -0.2715,
+      "usd_gold_change_pct": null,
       "usd_gold_instrument": "COMEX front-month gold futures close",
       "usd_gold_source": "Yahoo:GC=F",
       "mcx_inr_gold_close": null,
@@ -6009,16 +5994,31 @@
     },
     {
       "date": "2026-12-09",
-      "usd_gold_close": 3807.6,
-      "usd_gold_change_pct": 0.2765,
+      "usd_gold_close": 3801.8,
+      "usd_gold_change_pct": 0.1238,
       "usd_gold_instrument": "COMEX front-month gold futures close",
       "usd_gold_source": "Yahoo:GC=F",
       "mcx_inr_gold_close": null,
       "mcx_inr_gold_change_pct": null,
       "mcx_inr_gold_null_reason": "no-free-MCX-feed",
-      "usd_inr_rate": 92.427,
+      "usd_inr_rate": 92.5423,
       "usd_inr_source": "Yahoo:USDINR=X",
-      "usd_gold_inr_equiv": 351925.06,
+      "usd_gold_inr_equiv": 351827.31,
+      "usd_gold_inr_equiv_is_derived": true,
+      "usd_gold_inr_equiv_note": "DERIVED = COMEX front-month gold futures close x USD/INR spot FX rate; not a real MCX/exchange close"
+    },
+    {
+      "date": "2026-12-10",
+      "usd_gold_close": 3798.3,
+      "usd_gold_change_pct": -0.0921,
+      "usd_gold_instrument": "COMEX front-month gold futures close",
+      "usd_gold_source": "Yahoo:GC=F",
+      "mcx_inr_gold_close": null,
+      "mcx_inr_gold_change_pct": null,
+      "mcx_inr_gold_null_reason": "no-free-MCX-feed",
+      "usd_inr_rate": 92.657,
+      "usd_inr_source": "Yahoo:USDINR=X",
+      "usd_gold_inr_equiv": 351939.08,
       "usd_gold_inr_equiv_is_derived": true,
       "usd_gold_inr_equiv_note": "DERIVED = COMEX front-month gold futures close x USD/INR spot FX rate; not a real MCX/exchange close"
     }
@@ -6034,7 +6034,7 @@
       "published_at": "2026-10-27T18:00:00+00:00",
       "published_date": "2026-10-27",
       "confidence_discount": false,
-      "fetched_at": "2026-12-09T17:26:37+00:00",
+      "fetched_at": "2026-12-10T15:00:09+00:00",
       "magnitude_usd": 6000000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6049,7 +6049,7 @@
       "published_at": "2026-10-28T18:00:00+00:00",
       "published_date": "2026-10-28",
       "confidence_discount": false,
-      "fetched_at": "2026-12-09T17:26:35+00:00",
+      "fetched_at": "2026-12-10T15:00:07+00:00",
       "magnitude_usd": null,
       "rate_change_bps": 0.0,
       "leak_status": "input"
@@ -6064,7 +6064,7 @@
       "published_at": "2026-11-04T19:00:00+00:00",
       "published_date": "2026-11-04",
       "confidence_discount": false,
-      "fetched_at": "2026-12-09T17:26:37+00:00",
+      "fetched_at": "2026-12-10T15:00:09+00:00",
       "magnitude_usd": 6000000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6079,7 +6079,7 @@
       "published_at": "2026-11-05T19:00:00+00:00",
       "published_date": "2026-11-05",
       "confidence_discount": false,
-      "fetched_at": "2026-12-09T17:26:37+00:00",
+      "fetched_at": "2026-12-10T15:00:09+00:00",
       "magnitude_usd": 4000000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6094,7 +6094,7 @@
       "published_at": "2026-11-12T19:00:00+00:00",
       "published_date": "2026-11-12",
       "confidence_discount": false,
-      "fetched_at": "2026-12-09T17:26:37+00:00",
+      "fetched_at": "2026-12-10T15:00:09+00:00",
       "magnitude_usd": 556000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6109,7 +6109,7 @@
       "published_at": "2026-11-17T19:00:00+00:00",
       "published_date": "2026-11-17",
       "confidence_discount": false,
-      "fetched_at": "2026-12-09T17:26:37+00:00",
+      "fetched_at": "2026-12-10T15:00:09+00:00",
       "magnitude_usd": 1183000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6124,7 +6124,7 @@
       "published_at": "2026-11-18T19:00:00+00:00",
       "published_date": "2026-11-18",
       "confidence_discount": false,
-      "fetched_at": "2026-12-09T17:26:35+00:00",
+      "fetched_at": "2026-12-10T15:00:07+00:00",
       "magnitude_usd": null,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6139,7 +6139,7 @@
       "published_at": "2026-11-19T19:00:00+00:00",
       "published_date": "2026-11-19",
       "confidence_discount": false,
-      "fetched_at": "2026-12-09T17:26:37+00:00",
+      "fetched_at": "2026-12-10T15:00:09+00:00",
       "magnitude_usd": 254000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6154,7 +6154,7 @@
       "published_at": "2026-12-02T19:00:00+00:00",
       "published_date": "2026-12-02",
       "confidence_discount": false,
-      "fetched_at": "2026-12-09T17:26:37+00:00",
+      "fetched_at": "2026-12-10T15:00:09+00:00",
       "magnitude_usd": 6000000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6169,7 +6169,7 @@
       "published_at": "2026-12-03T19:00:00+00:00",
       "published_date": "2026-12-03",
       "confidence_discount": false,
-      "fetched_at": "2026-12-09T17:26:37+00:00",
+      "fetched_at": "2026-12-10T15:00:09+00:00",
       "magnitude_usd": 12500000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6184,28 +6184,28 @@
       "published_at": "2026-12-08T19:00:00+00:00",
       "published_date": "2026-12-08",
       "confidence_discount": false,
-      "fetched_at": "2026-12-09T17:26:37+00:00",
+      "fetched_at": "2026-12-10T15:00:09+00:00",
       "magnitude_usd": 910000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
     }
   ],
   "live_forecast": {
-    "as_of": "2026-12-09T17:26:35+00:00",
-    "target_date": "2026-12-10",
+    "as_of": "2026-12-10T15:00:07+00:00",
+    "target_date": "2026-12-11",
     "horizon_days": 1,
     "direction": "up",
     "prob_up": 0.59,
     "confidence": 0.59,
-    "magnitude_low_pct": 0.31,
+    "magnitude_low_pct": 0.12,
     "magnitude_high_pct": 1.69,
     "reasoning": [
-      "Gold has been rising over the last 3 days (+0.64%), and trends often continue",
+      "Gold has been rising over the last 3 days (+0.36%), and trends often continue",
       "The U.S. Treasury bought back bonds last session (Treasury Liquidity Support buyback (20Y to 30Y) \u2014 $0.91B accepted, $6.0B cap), a smaller-than-usual-sized one \u2014 this tends to push long-term interest rates down, which usually lifts gold",
-      "Lately gold has typically moved about 0.31\u20131.69% in a day (based on its recent ups and downs)"
+      "Lately gold has typically moved about 0.12\u20131.69% in a day (based on its recent ups and downs)"
     ],
     "factors": {
-      "momentum_pct": 0.642,
+      "momentum_pct": 0.357,
       "recent_buyback": true,
       "buyback_size_factor": 0.5,
       "recent_fomc": false,
@@ -6214,21 +6214,21 @@
     "honest_confidence": 0.5
   },
   "live_forecast_week": {
-    "as_of": "2026-12-09T17:26:35+00:00",
-    "target_date": "2026-12-16",
+    "as_of": "2026-12-10T15:00:07+00:00",
+    "target_date": "2026-12-17",
     "horizon_days": 5,
     "direction": "up",
     "prob_up": 0.59,
     "confidence": 0.59,
-    "magnitude_low_pct": 0.7,
+    "magnitude_low_pct": 0.26,
     "magnitude_high_pct": 3.78,
     "reasoning": [
-      "Gold has been rising over the last 5 days (+3.48%), and trends often continue",
+      "Gold has been rising over the last 5 days (+0.73%), and trends often continue",
       "The U.S. Treasury bought back bonds last session (Treasury Liquidity Support buyback (20Y to 30Y) \u2014 $0.91B accepted, $6.0B cap), a smaller-than-usual-sized one \u2014 this tends to push long-term interest rates down, which usually lifts gold",
-      "Lately gold has typically moved about 0.70\u20133.78% in a week (based on its recent ups and downs)"
+      "Lately gold has typically moved about 0.26\u20133.78% in a week (based on its recent ups and downs)"
     ],
     "factors": {
-      "momentum_pct": 3.481,
+      "momentum_pct": 0.727,
       "recent_buyback": true,
       "buyback_size_factor": 0.5,
       "recent_fomc": false,
@@ -6277,13 +6277,13 @@
       },
       {
         "stated_confidence": 0.57,
-        "n": 93,
-        "realized_hit_rate": 0.4409
+        "n": 92,
+        "realized_hit_rate": 0.4457
       },
       {
         "stated_confidence": 0.59,
-        "n": 21,
-        "realized_hit_rate": 0.381
+        "n": 22,
+        "realized_hit_rate": 0.3636
       },
       {
         "stated_confidence": 0.6,
@@ -6309,15 +6309,6 @@
     "horizon_days": 1,
     "n_effective": 247,
     "days": [
-      {
-        "target_date": "2025-12-16",
-        "direction": "up",
-        "confidence": 0.57,
-        "prob_up": 0.57,
-        "actual_pct": -0.067,
-        "actual_dir": "down",
-        "hit": false
-      },
       {
         "target_date": "2025-12-17",
         "direction": "up",
@@ -8528,9 +8519,18 @@
         "direction": "up",
         "confidence": 0.59,
         "prob_up": 0.59,
-        "actual_pct": 0.277,
+        "actual_pct": 0.124,
         "actual_dir": "up",
         "hit": true
+      },
+      {
+        "target_date": "2026-12-10",
+        "direction": "up",
+        "confidence": 0.59,
+        "prob_up": 0.59,
+        "actual_pct": -0.092,
+        "actual_dir": "down",
+        "hit": false
       }
     ]
   },
@@ -8580,27 +8580,18 @@
       },
       {
         "stated_confidence": 0.59,
-        "n": 26,
-        "realized_hit_rate": 0.1154
+        "n": 25,
+        "realized_hit_rate": 0.08
       },
       {
         "stated_confidence": 0.6,
-        "n": 51,
-        "realized_hit_rate": 0.549
+        "n": 52,
+        "realized_hit_rate": 0.5577
       }
     ],
     "horizon_days": 5,
     "n_effective": 48,
     "days": [
-      {
-        "target_date": "2025-12-24",
-        "direction": "up",
-        "confidence": 0.59,
-        "prob_up": 0.59,
-        "actual_pct": 2.947,
-        "actual_dir": "up",
-        "hit": true
-      },
       {
         "target_date": "2025-12-26",
         "direction": "up",
@@ -10757,7 +10748,16 @@
         "direction": "up",
         "confidence": 0.6,
         "prob_up": 0.6,
-        "actual_pct": 3.481,
+        "actual_pct": 3.324,
+        "actual_dir": "up",
+        "hit": true
+      },
+      {
+        "target_date": "2026-12-10",
+        "direction": "up",
+        "confidence": 0.6,
+        "prob_up": 0.6,
+        "actual_pct": 0.727,
         "actual_dir": "up",
         "hit": true
       }
@@ -10767,7 +10767,7 @@
     "n": 247,
     "hits": 120,
     "hit_rate": 0.4858,
-    "brier": 0.258,
+    "brier": 0.2582,
     "majority_class": "up",
     "majority_rate": 0.5101,
     "edge_vs_majority": -0.0243,
@@ -10779,27 +10779,18 @@
       },
       {
         "stated_confidence": 0.57,
-        "n": 93,
-        "realized_hit_rate": 0.4409
+        "n": 92,
+        "realized_hit_rate": 0.4457
       },
       {
         "stated_confidence": 0.61,
-        "n": 80,
-        "realized_hit_rate": 0.5125
+        "n": 81,
+        "realized_hit_rate": 0.5062
       }
     ],
     "horizon_days": 1,
     "n_effective": 247,
     "days": [
-      {
-        "target_date": "2025-12-16",
-        "direction": "up",
-        "confidence": 0.57,
-        "prob_up": 0.57,
-        "actual_pct": -0.067,
-        "actual_dir": "down",
-        "hit": false
-      },
       {
         "target_date": "2025-12-17",
         "direction": "up",
@@ -13010,21 +13001,30 @@
         "direction": "up",
         "confidence": 0.61,
         "prob_up": 0.61,
-        "actual_pct": 0.277,
+        "actual_pct": 0.124,
         "actual_dir": "up",
         "hit": true
+      },
+      {
+        "target_date": "2026-12-10",
+        "direction": "up",
+        "confidence": 0.61,
+        "prob_up": 0.61,
+        "actual_pct": -0.092,
+        "actual_dir": "down",
+        "hit": false
       }
     ]
   },
   "scoreboard": {
     "last_graded": {
-      "target_date": "2026-12-09",
+      "target_date": "2026-12-10",
       "direction": "up",
       "confidence": 0.59,
       "honest_confidence": 0.5,
-      "actual_dir": "up",
-      "actual_pct": 0.277,
-      "hit": true
+      "actual_dir": "down",
+      "actual_pct": -0.092,
+      "hit": false
     },
     "running": {
       "hits": 120,
@@ -13061,7 +13061,7 @@
     "caveat": "v2 reads what signals SAY (rate decision, buyback size), not just that they fired. Weights are prior-specified, not fitted, so the backtest is out-of-sample. Reading content barely moved accuracy and still does not beat a naive baseline \u2014 public policy is priced in. The value is transparent reasoning, not a market-beating edge."
   },
   "leak_demo": {
-    "cutoff": "2026-12-09T00:00:00Z",
+    "cutoff": "2026-12-10T00:00:00Z",
     "included": 11,
     "withheld": 0,
     "rule": "a signal informs the forecast only if published strictly before the cutoff"
