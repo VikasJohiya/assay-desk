@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T17:13:13+00:00",
+    "generated_at": "2026-12-12T19:00:34+00:00",
     "window": {
       "start": "2025-12-12",
       "end": "2026-12-12"
@@ -48,13 +48,13 @@
       "source": "Yahoo:GC=F",
       "instrument": "COMEX front-month gold futures close",
       "unit": "USD/oz",
-      "fetched_at": "2026-12-12T17:13:13+00:00"
+      "fetched_at": "2026-12-12T19:00:34+00:00"
     },
     "usd_inr": {
       "source": "Yahoo:USDINR=X",
       "instrument": "USD/INR spot FX rate",
       "unit": "INR per USD",
-      "fetched_at": "2026-12-12T17:13:13+00:00"
+      "fetched_at": "2026-12-12T19:00:34+00:00"
     }
   },
   "entry": {
@@ -6019,7 +6019,7 @@
       "published_at": "2026-10-28T18:00:00+00:00",
       "published_date": "2026-10-28",
       "confidence_discount": false,
-      "fetched_at": "2026-12-12T17:13:13+00:00",
+      "fetched_at": "2026-12-12T19:00:34+00:00",
       "magnitude_usd": null,
       "rate_change_bps": 0.0,
       "leak_status": "input"
@@ -6034,7 +6034,7 @@
       "published_at": "2026-11-04T19:00:00+00:00",
       "published_date": "2026-11-04",
       "confidence_discount": false,
-      "fetched_at": "2026-12-12T17:13:15+00:00",
+      "fetched_at": "2026-12-12T19:00:35+00:00",
       "magnitude_usd": 6000000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6049,7 +6049,7 @@
       "published_at": "2026-11-05T19:00:00+00:00",
       "published_date": "2026-11-05",
       "confidence_discount": false,
-      "fetched_at": "2026-12-12T17:13:15+00:00",
+      "fetched_at": "2026-12-12T19:00:35+00:00",
       "magnitude_usd": 4000000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6064,7 +6064,7 @@
       "published_at": "2026-11-12T19:00:00+00:00",
       "published_date": "2026-11-12",
       "confidence_discount": false,
-      "fetched_at": "2026-12-12T17:13:15+00:00",
+      "fetched_at": "2026-12-12T19:00:35+00:00",
       "magnitude_usd": 556000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6079,7 +6079,7 @@
       "published_at": "2026-11-17T19:00:00+00:00",
       "published_date": "2026-11-17",
       "confidence_discount": false,
-      "fetched_at": "2026-12-12T17:13:15+00:00",
+      "fetched_at": "2026-12-12T19:00:35+00:00",
       "magnitude_usd": 1183000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6094,7 +6094,7 @@
       "published_at": "2026-11-18T19:00:00+00:00",
       "published_date": "2026-11-18",
       "confidence_discount": false,
-      "fetched_at": "2026-12-12T17:13:13+00:00",
+      "fetched_at": "2026-12-12T19:00:34+00:00",
       "magnitude_usd": null,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6109,7 +6109,7 @@
       "published_at": "2026-11-19T19:00:00+00:00",
       "published_date": "2026-11-19",
       "confidence_discount": false,
-      "fetched_at": "2026-12-12T17:13:15+00:00",
+      "fetched_at": "2026-12-12T19:00:35+00:00",
       "magnitude_usd": 254000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6124,7 +6124,7 @@
       "published_at": "2026-12-02T19:00:00+00:00",
       "published_date": "2026-12-02",
       "confidence_discount": false,
-      "fetched_at": "2026-12-12T17:13:15+00:00",
+      "fetched_at": "2026-12-12T19:00:35+00:00",
       "magnitude_usd": 6000000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6139,7 +6139,7 @@
       "published_at": "2026-12-03T19:00:00+00:00",
       "published_date": "2026-12-03",
       "confidence_discount": false,
-      "fetched_at": "2026-12-12T17:13:15+00:00",
+      "fetched_at": "2026-12-12T19:00:35+00:00",
       "magnitude_usd": 12500000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6154,55 +6154,51 @@
       "published_at": "2026-12-08T19:00:00+00:00",
       "published_date": "2026-12-08",
       "confidence_discount": false,
-      "fetched_at": "2026-12-12T17:13:15+00:00",
+      "fetched_at": "2026-12-12T19:00:35+00:00",
       "magnitude_usd": 910000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
     }
   ],
   "live_forecast": {
-    "as_of": "2026-12-12T17:13:13+00:00",
+    "as_of": "2026-12-12T19:00:34+00:00",
     "target_date": "2026-12-14",
     "horizon_days": 1,
     "direction": "down",
-    "prob_up": 0.45,
-    "confidence": 0.55,
+    "prob_up": 0.43,
+    "confidence": 0.57,
     "magnitude_low_pct": 0.11,
     "magnitude_high_pct": 1.44,
     "reasoning": [
       "Gold has been falling over the last 3 days (-1.41%), and trends often continue",
-      "The U.S. Treasury bought back bonds last session (Treasury Liquidity Support buyback (20Y to 30Y) \u2014 $0.91B accepted, $6.0B cap), a smaller-than-usual-sized one \u2014 this tends to push long-term interest rates down, which usually lifts gold",
       "Lately gold has typically moved about 0.11\u20131.44% in a day (based on its recent ups and downs)"
     ],
     "factors": {
       "momentum_pct": -1.406,
-      "recent_buyback": true,
-      "buyback_size_factor": 0.5,
+      "recent_buyback": false,
       "recent_fomc": false,
-      "score": -0.7
+      "score": -1.0
     },
     "honest_confidence": 0.5
   },
   "live_forecast_week": {
-    "as_of": "2026-12-12T17:13:13+00:00",
+    "as_of": "2026-12-12T19:00:34+00:00",
     "target_date": "2026-12-18",
     "horizon_days": 5,
     "direction": "down",
-    "prob_up": 0.45,
-    "confidence": 0.55,
+    "prob_up": 0.43,
+    "confidence": 0.57,
     "magnitude_low_pct": 0.24,
     "magnitude_high_pct": 3.22,
     "reasoning": [
       "Gold has been falling over the last 5 days (-1.05%), and trends often continue",
-      "The U.S. Treasury bought back bonds last session (Treasury Liquidity Support buyback (20Y to 30Y) \u2014 $0.91B accepted, $6.0B cap), a smaller-than-usual-sized one \u2014 this tends to push long-term interest rates down, which usually lifts gold",
       "Lately gold has typically moved about 0.24\u20133.22% in a week (based on its recent ups and downs)"
     ],
     "factors": {
       "momentum_pct": -1.047,
-      "recent_buyback": true,
-      "buyback_size_factor": 0.5,
+      "recent_buyback": false,
       "recent_fomc": false,
-      "score": -0.7
+      "score": -1.0
     },
     "honest_confidence": 0.5
   },
