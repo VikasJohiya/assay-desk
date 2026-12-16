@@ -7786,7 +7786,7 @@
     "mag_low": null,
     "mag_high": null,
     "reasoning": [],
-    "actual_pct": -1.661,
+    "actual_pct": -2.421,
     "actual_dir": "down",
     "hit": true,
     "graded_at": ""
@@ -7802,7 +7802,7 @@
     "mag_low": null,
     "mag_high": null,
     "reasoning": [],
-    "actual_pct": -3.309,
+    "actual_pct": -4.056,
     "actual_dir": "down",
     "hit": false,
     "graded_at": ""
