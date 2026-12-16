@@ -63,8 +63,8 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "price": 107988.0,
-      "valuation_pct": 0.02,
+      "price": 108529.76,
+      "valuation_pct": 0.024,
       "posture": "accumulate",
       "phase": "live",
       "band_downside_pct": -6.58,
@@ -1330,7 +1330,7 @@
       "band_downside_pct": -5.65,
       "band_median_pct": 6.14,
       "band_upside_pct": 24.74,
-      "fwd_return_pct": -19.18,
+      "fwd_return_pct": -18.78,
       "positive": false,
       "within_band": false,
       "vs_median": "below"
