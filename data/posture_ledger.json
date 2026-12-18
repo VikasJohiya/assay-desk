@@ -55,7 +55,7 @@
           "label": "Reasonable to accumulate",
           "n": 20,
           "pct_positive": 0.0,
-          "median_fwd_pct": -18.56
+          "median_fwd_pct": -18.62
         }
       }
     }
@@ -63,8 +63,8 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "price": 109625.79,
-      "valuation_pct": 0.044,
+      "price": 108889.88,
+      "valuation_pct": 0.032,
       "posture": "accumulate",
       "phase": "live",
       "band_downside_pct": -6.6,
@@ -1330,7 +1330,7 @@
       "band_downside_pct": -5.65,
       "band_median_pct": 6.14,
       "band_upside_pct": 24.74,
-      "fwd_return_pct": -14.33,
+      "fwd_return_pct": -14.9,
       "positive": false,
       "within_band": false,
       "vs_median": "below"
