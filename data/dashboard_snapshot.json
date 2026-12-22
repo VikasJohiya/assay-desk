@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T09:25:29+00:00",
+    "generated_at": "2026-12-22T10:52:35+00:00",
     "window": {
       "start": "2025-12-22",
       "end": "2026-12-22"
@@ -30,16 +30,16 @@
   },
   "latest_price": {
     "date": "2026-12-22",
-    "usd_gold_close": 3612.1,
-    "usd_gold_change_pct": -0.6546,
+    "usd_gold_close": 3607.3,
+    "usd_gold_change_pct": -0.7866,
     "usd_gold_instrument": "COMEX front-month gold futures close",
     "usd_gold_source": "Yahoo:GC=F",
     "mcx_inr_gold_close": null,
     "mcx_inr_gold_change_pct": null,
     "mcx_inr_gold_null_reason": "no-free-MCX-feed",
-    "usd_inr_rate": 92.7725,
+    "usd_inr_rate": 92.79,
     "usd_inr_source": "Yahoo:USDINR=X",
-    "usd_gold_inr_equiv": 335103.55,
+    "usd_gold_inr_equiv": 334721.37,
     "usd_gold_inr_equiv_is_derived": true,
     "usd_gold_inr_equiv_note": "DERIVED = COMEX front-month gold futures close x USD/INR spot FX rate; not a real MCX/exchange close"
   },
@@ -48,23 +48,23 @@
       "source": "Yahoo:GC=F",
       "instrument": "COMEX front-month gold futures close",
       "unit": "USD/oz",
-      "fetched_at": "2026-12-22T09:25:29+00:00"
+      "fetched_at": "2026-12-22T10:52:35+00:00"
     },
     "usd_inr": {
       "source": "Yahoo:USDINR=X",
       "instrument": "USD/INR spot FX rate",
       "unit": "INR per USD",
-      "fetched_at": "2026-12-22T09:25:29+00:00"
+      "fetched_at": "2026-12-22T10:52:36+00:00"
     }
   },
   "entry": {
     "default_basis": "INR",
     "default_horizon": "6-month",
     "USD": {
-      "as_of_price": 3612.0,
+      "as_of_price": 3607.3,
       "history_years": 20.0,
       "valuation_pct": 0.016,
-      "above_ma200_pct": -15.93,
+      "above_ma200_pct": -16.04,
       "horizons": {
         "1-month": {
           "days": 21,
@@ -110,10 +110,10 @@
       "unit": "USD/oz"
     },
     "INR": {
-      "as_of_price": 107735.31,
+      "as_of_price": 107615.42,
       "history_years": 20.0,
-      "valuation_pct": 0.024,
-      "above_ma200_pct": -17.65,
+      "valuation_pct": 0.016,
+      "above_ma200_pct": -17.74,
       "horizons": {
         "1-month": {
           "days": 21,
@@ -217,7 +217,7 @@
             "label": "Reasonable to accumulate",
             "n": 22,
             "pct_positive": 0.0,
-            "median_fwd_pct": -18.91
+            "median_fwd_pct": -18.95
           }
         }
       }
@@ -225,8 +225,8 @@
     "recent": [
       {
         "date": "2026-12-22",
-        "price": 107735.31,
-        "valuation_pct": 0.024,
+        "price": 107615.42,
+        "valuation_pct": 0.016,
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.61,
@@ -1492,7 +1492,7 @@
         "band_downside_pct": -5.65,
         "band_median_pct": 6.13,
         "band_upside_pct": 24.74,
-        "fwd_return_pct": -11.49,
+        "fwd_return_pct": -11.59,
         "positive": false,
         "within_band": false,
         "vs_median": "below"
@@ -6009,16 +6009,16 @@
     },
     {
       "date": "2026-12-22",
-      "usd_gold_close": 3612.1,
-      "usd_gold_change_pct": -0.6546,
+      "usd_gold_close": 3607.3,
+      "usd_gold_change_pct": -0.7866,
       "usd_gold_instrument": "COMEX front-month gold futures close",
       "usd_gold_source": "Yahoo:GC=F",
       "mcx_inr_gold_close": null,
       "mcx_inr_gold_change_pct": null,
       "mcx_inr_gold_null_reason": "no-free-MCX-feed",
-      "usd_inr_rate": 92.7725,
+      "usd_inr_rate": 92.79,
       "usd_inr_source": "Yahoo:USDINR=X",
-      "usd_gold_inr_equiv": 335103.55,
+      "usd_gold_inr_equiv": 334721.37,
       "usd_gold_inr_equiv_is_derived": true,
       "usd_gold_inr_equiv_note": "DERIVED = COMEX front-month gold futures close x USD/INR spot FX rate; not a real MCX/exchange close"
     }
@@ -6034,7 +6034,7 @@
       "published_at": "2026-11-12T19:00:00+00:00",
       "published_date": "2026-11-12",
       "confidence_discount": false,
-      "fetched_at": "2026-12-22T09:25:31+00:00",
+      "fetched_at": "2026-12-22T10:52:37+00:00",
       "magnitude_usd": 556000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6049,7 +6049,7 @@
       "published_at": "2026-11-17T19:00:00+00:00",
       "published_date": "2026-11-17",
       "confidence_discount": false,
-      "fetched_at": "2026-12-22T09:25:31+00:00",
+      "fetched_at": "2026-12-22T10:52:37+00:00",
       "magnitude_usd": 1183000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6064,7 +6064,7 @@
       "published_at": "2026-11-18T19:00:00+00:00",
       "published_date": "2026-11-18",
       "confidence_discount": false,
-      "fetched_at": "2026-12-22T09:25:29+00:00",
+      "fetched_at": "2026-12-22T10:52:36+00:00",
       "magnitude_usd": null,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6079,7 +6079,7 @@
       "published_at": "2026-11-19T19:00:00+00:00",
       "published_date": "2026-11-19",
       "confidence_discount": false,
-      "fetched_at": "2026-12-22T09:25:31+00:00",
+      "fetched_at": "2026-12-22T10:52:37+00:00",
       "magnitude_usd": 254000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6094,7 +6094,7 @@
       "published_at": "2026-12-02T19:00:00+00:00",
       "published_date": "2026-12-02",
       "confidence_discount": false,
-      "fetched_at": "2026-12-22T09:25:31+00:00",
+      "fetched_at": "2026-12-22T10:52:37+00:00",
       "magnitude_usd": 6000000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6109,7 +6109,7 @@
       "published_at": "2026-12-03T19:00:00+00:00",
       "published_date": "2026-12-03",
       "confidence_discount": false,
-      "fetched_at": "2026-12-22T09:25:31+00:00",
+      "fetched_at": "2026-12-22T10:52:37+00:00",
       "magnitude_usd": 12500000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6124,7 +6124,7 @@
       "published_at": "2026-12-08T19:00:00+00:00",
       "published_date": "2026-12-08",
       "confidence_discount": false,
-      "fetched_at": "2026-12-22T09:25:31+00:00",
+      "fetched_at": "2026-12-22T10:52:37+00:00",
       "magnitude_usd": 910000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6139,7 +6139,7 @@
       "published_at": "2026-12-16T19:00:00+00:00",
       "published_date": "2026-12-16",
       "confidence_discount": false,
-      "fetched_at": "2026-12-22T09:25:31+00:00",
+      "fetched_at": "2026-12-22T10:52:37+00:00",
       "magnitude_usd": 12500000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6154,7 +6154,7 @@
       "published_at": "2026-12-17T19:00:00+00:00",
       "published_date": "2026-12-17",
       "confidence_discount": false,
-      "fetched_at": "2026-12-22T09:25:31+00:00",
+      "fetched_at": "2026-12-22T10:52:37+00:00",
       "magnitude_usd": 897000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6169,27 +6169,27 @@
       "published_at": "2026-12-22T19:00:00+00:00",
       "published_date": "2026-12-22",
       "confidence_discount": false,
-      "fetched_at": "2026-12-22T09:25:31+00:00",
+      "fetched_at": "2026-12-22T10:52:37+00:00",
       "magnitude_usd": null,
       "rate_change_bps": null,
       "leak_status": "withheld"
     }
   ],
   "live_forecast": {
-    "as_of": "2026-12-22T09:25:29+00:00",
+    "as_of": "2026-12-22T10:52:35+00:00",
     "target_date": "2026-12-23",
     "horizon_days": 1,
     "direction": "down",
     "prob_up": 0.43,
     "confidence": 0.57,
-    "magnitude_low_pct": 0.52,
+    "magnitude_low_pct": 0.62,
     "magnitude_high_pct": 1.8,
     "reasoning": [
-      "Gold has been falling over the last 3 days (-3.28%), and trends often continue",
-      "Lately gold has typically moved about 0.52\u20131.80% in a day (based on its recent ups and downs)"
+      "Gold has been falling over the last 3 days (-3.41%), and trends often continue",
+      "Lately gold has typically moved about 0.62\u20131.80% in a day (based on its recent ups and downs)"
     ],
     "factors": {
-      "momentum_pct": -3.28,
+      "momentum_pct": -3.409,
       "recent_buyback": false,
       "recent_fomc": false,
       "score": -1.0
@@ -6197,20 +6197,20 @@
     "honest_confidence": 0.5
   },
   "live_forecast_week": {
-    "as_of": "2026-12-22T09:25:29+00:00",
+    "as_of": "2026-12-22T10:52:35+00:00",
     "target_date": "2026-12-29",
     "horizon_days": 5,
     "direction": "down",
     "prob_up": 0.43,
     "confidence": 0.57,
-    "magnitude_low_pct": 1.17,
+    "magnitude_low_pct": 1.39,
     "magnitude_high_pct": 4.02,
     "reasoning": [
-      "Gold has been falling over the last 5 days (-3.37%), and trends often continue",
-      "Lately gold has typically moved about 1.17\u20134.02% in a week (based on its recent ups and downs)"
+      "Gold has been falling over the last 5 days (-3.50%), and trends often continue",
+      "Lately gold has typically moved about 1.39\u20134.02% in a week (based on its recent ups and downs)"
     ],
     "factors": {
-      "momentum_pct": -3.371,
+      "momentum_pct": -3.499,
       "recent_buyback": false,
       "recent_fomc": false,
       "score": -1.0
@@ -8509,7 +8509,7 @@
         "direction": "down",
         "confidence": 0.57,
         "prob_up": 0.43,
-        "actual_pct": -0.655,
+        "actual_pct": -0.787,
         "actual_dir": "down",
         "hit": true
       }
@@ -10738,7 +10738,7 @@
         "direction": "down",
         "confidence": 0.57,
         "prob_up": 0.43,
-        "actual_pct": -3.371,
+        "actual_pct": -3.499,
         "actual_dir": "down",
         "hit": true
       }
@@ -12991,7 +12991,7 @@
         "direction": "down",
         "confidence": 0.57,
         "prob_up": 0.43,
-        "actual_pct": -0.655,
+        "actual_pct": -0.787,
         "actual_dir": "down",
         "hit": true
       }
@@ -13004,7 +13004,7 @@
       "confidence": 0.57,
       "honest_confidence": 0.5,
       "actual_dir": "down",
-      "actual_pct": -0.655,
+      "actual_pct": -0.787,
       "hit": true
     },
     "running": {
