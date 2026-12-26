@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T11:10:57+00:00",
+    "generated_at": "2026-12-26T06:57:13+00:00",
     "window": {
-      "start": "2025-12-25",
-      "end": "2026-12-25"
+      "start": "2025-12-26",
+      "end": "2026-12-26"
     },
     "leak_window": {
-      "start": "2026-11-10",
-      "end": "2026-12-25"
+      "start": "2026-11-11",
+      "end": "2026-12-26"
     },
     "as_of_date": "2026-12-24",
-    "forecast_cutoff": "2026-12-25T00:00:00Z",
+    "forecast_cutoff": "2026-12-26T00:00:00Z",
     "phase": "Phase 1 \u2014 ingestion pipeline (prices + US signals)",
     "disclaimer": "Decision-support tool, not financial advice. Forecasts come from a transparent model (content-v2) with prior-specified weights, not fitted, evaluated out-of-sample over a full year \u2014 every number is computed and measured, never invented. Reading signal content (FOMC rate decisions, buyback size) barely moved accuracy and still does NOT beat a naive always-up baseline on either horizon: public policy is priced in. The value here is transparent reasoning, not a validated market-beating edge. Do not act on it as a trading signal."
   },
@@ -48,13 +48,13 @@
       "source": "Yahoo:GC=F",
       "instrument": "COMEX front-month gold futures close",
       "unit": "USD/oz",
-      "fetched_at": "2026-12-25T11:10:57+00:00"
+      "fetched_at": "2026-12-26T06:57:13+00:00"
     },
     "usd_inr": {
       "source": "Yahoo:USDINR=X",
       "instrument": "USD/INR spot FX rate",
       "unit": "INR per USD",
-      "fetched_at": "2026-12-25T11:10:57+00:00"
+      "fetched_at": "2026-12-26T06:57:13+00:00"
     }
   },
   "entry": {
@@ -6019,7 +6019,7 @@
       "published_at": "2026-11-12T19:00:00+00:00",
       "published_date": "2026-11-12",
       "confidence_discount": false,
-      "fetched_at": "2026-12-25T11:10:59+00:00",
+      "fetched_at": "2026-12-26T06:57:15+00:00",
       "magnitude_usd": 556000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6034,7 +6034,7 @@
       "published_at": "2026-11-17T19:00:00+00:00",
       "published_date": "2026-11-17",
       "confidence_discount": false,
-      "fetched_at": "2026-12-25T11:10:59+00:00",
+      "fetched_at": "2026-12-26T06:57:15+00:00",
       "magnitude_usd": 1183000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6049,7 +6049,7 @@
       "published_at": "2026-11-18T19:00:00+00:00",
       "published_date": "2026-11-18",
       "confidence_discount": false,
-      "fetched_at": "2026-12-25T11:10:57+00:00",
+      "fetched_at": "2026-12-26T06:57:14+00:00",
       "magnitude_usd": null,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6064,7 +6064,7 @@
       "published_at": "2026-11-19T19:00:00+00:00",
       "published_date": "2026-11-19",
       "confidence_discount": false,
-      "fetched_at": "2026-12-25T11:10:59+00:00",
+      "fetched_at": "2026-12-26T06:57:15+00:00",
       "magnitude_usd": 254000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6079,7 +6079,7 @@
       "published_at": "2026-12-02T19:00:00+00:00",
       "published_date": "2026-12-02",
       "confidence_discount": false,
-      "fetched_at": "2026-12-25T11:10:59+00:00",
+      "fetched_at": "2026-12-26T06:57:15+00:00",
       "magnitude_usd": 6000000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6094,7 +6094,7 @@
       "published_at": "2026-12-03T19:00:00+00:00",
       "published_date": "2026-12-03",
       "confidence_discount": false,
-      "fetched_at": "2026-12-25T11:10:59+00:00",
+      "fetched_at": "2026-12-26T06:57:15+00:00",
       "magnitude_usd": 12500000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6109,7 +6109,7 @@
       "published_at": "2026-12-08T19:00:00+00:00",
       "published_date": "2026-12-08",
       "confidence_discount": false,
-      "fetched_at": "2026-12-25T11:10:59+00:00",
+      "fetched_at": "2026-12-26T06:57:15+00:00",
       "magnitude_usd": 910000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6124,7 +6124,7 @@
       "published_at": "2026-12-16T19:00:00+00:00",
       "published_date": "2026-12-16",
       "confidence_discount": false,
-      "fetched_at": "2026-12-25T11:10:59+00:00",
+      "fetched_at": "2026-12-26T06:57:15+00:00",
       "magnitude_usd": 12500000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6139,7 +6139,7 @@
       "published_at": "2026-12-17T19:00:00+00:00",
       "published_date": "2026-12-17",
       "confidence_discount": false,
-      "fetched_at": "2026-12-25T11:10:59+00:00",
+      "fetched_at": "2026-12-26T06:57:15+00:00",
       "magnitude_usd": 897000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6154,14 +6154,14 @@
       "published_at": "2026-12-22T19:00:00+00:00",
       "published_date": "2026-12-22",
       "confidence_discount": false,
-      "fetched_at": "2026-12-25T11:10:59+00:00",
+      "fetched_at": "2026-12-26T06:57:15+00:00",
       "magnitude_usd": 6000000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
     }
   ],
   "live_forecast": {
-    "as_of": "2026-12-25T11:10:57+00:00",
+    "as_of": "2026-12-26T06:57:13+00:00",
     "target_date": "2026-12-25",
     "horizon_days": 1,
     "direction": "up",
@@ -6184,7 +6184,7 @@
     "honest_confidence": 0.5
   },
   "live_forecast_week": {
-    "as_of": "2026-12-25T11:10:57+00:00",
+    "as_of": "2026-12-26T06:57:13+00:00",
     "target_date": "2026-12-31",
     "horizon_days": 5,
     "direction": "down",
@@ -13004,7 +13004,7 @@
     "caveat": "v2 reads what signals SAY (rate decision, buyback size), not just that they fired. Weights are prior-specified, not fitted, so the backtest is out-of-sample. Reading content barely moved accuracy and still does not beat a naive baseline \u2014 public policy is priced in. The value is transparent reasoning, not a market-beating edge."
   },
   "leak_demo": {
-    "cutoff": "2026-12-25T00:00:00Z",
+    "cutoff": "2026-12-26T00:00:00Z",
     "included": 10,
     "withheld": 0,
     "rule": "a signal informs the forecast only if published strictly before the cutoff"
