@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T07:35:06+00:00",
+    "generated_at": "2026-12-30T09:44:39+00:00",
     "window": {
       "start": "2025-12-30",
       "end": "2026-12-30"
@@ -30,16 +30,16 @@
   },
   "latest_price": {
     "date": "2026-12-30",
-    "usd_gold_close": 3573.6,
-    "usd_gold_change_pct": 0.2637,
+    "usd_gold_close": 3560.3,
+    "usd_gold_change_pct": -0.1094,
     "usd_gold_instrument": "COMEX front-month gold futures close",
     "usd_gold_source": "Yahoo:GC=F",
     "mcx_inr_gold_close": null,
     "mcx_inr_gold_change_pct": null,
     "mcx_inr_gold_null_reason": "no-free-MCX-feed",
-    "usd_inr_rate": 93.6375,
+    "usd_inr_rate": 93.68,
     "usd_inr_source": "Yahoo:USDINR=X",
-    "usd_gold_inr_equiv": 334622.97,
+    "usd_gold_inr_equiv": 333528.91,
     "usd_gold_inr_equiv_is_derived": true,
     "usd_gold_inr_equiv_note": "DERIVED = COMEX front-month gold futures close x USD/INR spot FX rate; not a real MCX/exchange close"
   },
@@ -48,23 +48,23 @@
       "source": "Yahoo:GC=F",
       "instrument": "COMEX front-month gold futures close",
       "unit": "USD/oz",
-      "fetched_at": "2026-12-30T07:35:07+00:00"
+      "fetched_at": "2026-12-30T09:44:39+00:00"
     },
     "usd_inr": {
       "source": "Yahoo:USDINR=X",
       "instrument": "USD/INR spot FX rate",
       "unit": "INR per USD",
-      "fetched_at": "2026-12-30T07:35:07+00:00"
+      "fetched_at": "2026-12-30T09:44:39+00:00"
     }
   },
   "entry": {
     "default_basis": "INR",
     "default_horizon": "6-month",
     "USD": {
-      "as_of_price": 3573.6,
+      "as_of_price": 3560.3,
       "history_years": 20.0,
-      "valuation_pct": 0.02,
-      "above_ma200_pct": -16.08,
+      "valuation_pct": 0.012,
+      "above_ma200_pct": -16.39,
       "horizons": {
         "1-month": {
           "days": 21,
@@ -110,10 +110,10 @@
       "unit": "USD/oz"
     },
     "INR": {
-      "as_of_price": 107583.78,
+      "as_of_price": 107232.03,
       "history_years": 20.0,
-      "valuation_pct": 0.028,
-      "above_ma200_pct": -17.07,
+      "valuation_pct": 0.024,
+      "above_ma200_pct": -17.34,
       "horizons": {
         "1-month": {
           "days": 21,
@@ -225,8 +225,8 @@
     "recent": [
       {
         "date": "2026-12-30",
-        "price": 107583.78,
-        "valuation_pct": 0.028,
+        "price": 107232.03,
+        "valuation_pct": 0.024,
         "posture": "accumulate",
         "phase": "live",
         "band_downside_pct": -6.67,
@@ -1492,7 +1492,7 @@
         "band_downside_pct": -5.65,
         "band_median_pct": 6.13,
         "band_upside_pct": 24.74,
-        "fwd_return_pct": -14.1,
+        "fwd_return_pct": -14.38,
         "positive": false,
         "within_band": false,
         "vs_median": "below"
@@ -6009,16 +6009,16 @@
     },
     {
       "date": "2026-12-30",
-      "usd_gold_close": 3573.6,
-      "usd_gold_change_pct": 0.2637,
+      "usd_gold_close": 3560.3,
+      "usd_gold_change_pct": -0.1094,
       "usd_gold_instrument": "COMEX front-month gold futures close",
       "usd_gold_source": "Yahoo:GC=F",
       "mcx_inr_gold_close": null,
       "mcx_inr_gold_change_pct": null,
       "mcx_inr_gold_null_reason": "no-free-MCX-feed",
-      "usd_inr_rate": 93.6375,
+      "usd_inr_rate": 93.68,
       "usd_inr_source": "Yahoo:USDINR=X",
-      "usd_gold_inr_equiv": 334622.97,
+      "usd_gold_inr_equiv": 333528.91,
       "usd_gold_inr_equiv_is_derived": true,
       "usd_gold_inr_equiv_note": "DERIVED = COMEX front-month gold futures close x USD/INR spot FX rate; not a real MCX/exchange close"
     }
@@ -6034,7 +6034,7 @@
       "published_at": "2026-11-17T19:00:00+00:00",
       "published_date": "2026-11-17",
       "confidence_discount": false,
-      "fetched_at": "2026-12-30T07:35:08+00:00",
+      "fetched_at": "2026-12-30T09:44:40+00:00",
       "magnitude_usd": 1183000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6049,7 +6049,7 @@
       "published_at": "2026-11-18T19:00:00+00:00",
       "published_date": "2026-11-18",
       "confidence_discount": false,
-      "fetched_at": "2026-12-30T07:35:07+00:00",
+      "fetched_at": "2026-12-30T09:44:39+00:00",
       "magnitude_usd": null,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6064,7 +6064,7 @@
       "published_at": "2026-11-19T19:00:00+00:00",
       "published_date": "2026-11-19",
       "confidence_discount": false,
-      "fetched_at": "2026-12-30T07:35:08+00:00",
+      "fetched_at": "2026-12-30T09:44:40+00:00",
       "magnitude_usd": 254000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6079,7 +6079,7 @@
       "published_at": "2026-12-02T19:00:00+00:00",
       "published_date": "2026-12-02",
       "confidence_discount": false,
-      "fetched_at": "2026-12-30T07:35:08+00:00",
+      "fetched_at": "2026-12-30T09:44:40+00:00",
       "magnitude_usd": 6000000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6094,7 +6094,7 @@
       "published_at": "2026-12-03T19:00:00+00:00",
       "published_date": "2026-12-03",
       "confidence_discount": false,
-      "fetched_at": "2026-12-30T07:35:08+00:00",
+      "fetched_at": "2026-12-30T09:44:40+00:00",
       "magnitude_usd": 12500000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6109,7 +6109,7 @@
       "published_at": "2026-12-08T19:00:00+00:00",
       "published_date": "2026-12-08",
       "confidence_discount": false,
-      "fetched_at": "2026-12-30T07:35:08+00:00",
+      "fetched_at": "2026-12-30T09:44:40+00:00",
       "magnitude_usd": 910000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6124,7 +6124,7 @@
       "published_at": "2026-12-16T19:00:00+00:00",
       "published_date": "2026-12-16",
       "confidence_discount": false,
-      "fetched_at": "2026-12-30T07:35:08+00:00",
+      "fetched_at": "2026-12-30T09:44:40+00:00",
       "magnitude_usd": 12500000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6139,7 +6139,7 @@
       "published_at": "2026-12-17T19:00:00+00:00",
       "published_date": "2026-12-17",
       "confidence_discount": false,
-      "fetched_at": "2026-12-30T07:35:08+00:00",
+      "fetched_at": "2026-12-30T09:44:40+00:00",
       "magnitude_usd": 897000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
@@ -6154,14 +6154,14 @@
       "published_at": "2026-12-22T19:00:00+00:00",
       "published_date": "2026-12-22",
       "confidence_discount": false,
-      "fetched_at": "2026-12-30T07:35:08+00:00",
+      "fetched_at": "2026-12-30T09:44:40+00:00",
       "magnitude_usd": 6000000000.0,
       "rate_change_bps": null,
       "leak_status": "input"
     }
   ],
   "live_forecast": {
-    "as_of": "2026-12-30T07:35:06+00:00",
+    "as_of": "2026-12-30T09:44:39+00:00",
     "target_date": "2026-12-31",
     "horizon_days": 1,
     "direction": "down",
@@ -6170,11 +6170,11 @@
     "magnitude_low_pct": 0.66,
     "magnitude_high_pct": 1.8,
     "reasoning": [
-      "Gold has been falling over the last 3 days (-2.00%), and trends often continue",
+      "Gold has been falling over the last 3 days (-2.37%), and trends often continue",
       "Lately gold has typically moved about 0.66\u20131.80% in a day (based on its recent ups and downs)"
     ],
     "factors": {
-      "momentum_pct": -2.005,
+      "momentum_pct": -2.369,
       "recent_buyback": false,
       "recent_fomc": false,
       "score": -1.0
@@ -6182,7 +6182,7 @@
     "honest_confidence": 0.5
   },
   "live_forecast_week": {
-    "as_of": "2026-12-30T07:35:06+00:00",
+    "as_of": "2026-12-30T09:44:39+00:00",
     "target_date": "2027-01-06",
     "horizon_days": 5,
     "direction": "down",
@@ -6191,11 +6191,11 @@
     "magnitude_low_pct": 1.48,
     "magnitude_high_pct": 4.02,
     "reasoning": [
-      "Gold has been falling over the last 5 days (-0.93%), and trends often continue",
+      "Gold has been falling over the last 5 days (-1.30%), and trends often continue",
       "Lately gold has typically moved about 1.48\u20134.02% in a week (based on its recent ups and downs)"
     ],
     "factors": {
-      "momentum_pct": -0.934,
+      "momentum_pct": -1.303,
       "recent_buyback": false,
       "recent_fomc": false,
       "score": -1.0
@@ -6204,11 +6204,11 @@
   },
   "backtest": {
     "n": 247,
-    "hits": 118,
-    "hit_rate": 0.4777,
-    "brier": 0.2596,
+    "hits": 119,
+    "hit_rate": 0.4818,
+    "brier": 0.259,
     "majority_class": "down",
-    "majority_rate": 0.502,
+    "majority_rate": 0.5061,
     "edge_vs_majority": -0.0243,
     "calibration": [
       {
@@ -6244,7 +6244,7 @@
       {
         "stated_confidence": 0.57,
         "n": 90,
-        "realized_hit_rate": 0.4333
+        "realized_hit_rate": 0.4444
       },
       {
         "stated_confidence": 0.59,
@@ -8494,9 +8494,9 @@
         "direction": "down",
         "confidence": 0.57,
         "prob_up": 0.43,
-        "actual_pct": 0.264,
-        "actual_dir": "up",
-        "hit": false
+        "actual_pct": -0.109,
+        "actual_dir": "down",
+        "hit": true
       }
     ]
   },
@@ -10723,7 +10723,7 @@
         "direction": "down",
         "confidence": 0.51,
         "prob_up": 0.49,
-        "actual_pct": -0.934,
+        "actual_pct": -1.303,
         "actual_dir": "down",
         "hit": true
       }
@@ -10731,11 +10731,11 @@
   },
   "backtest_v1": {
     "n": 247,
-    "hits": 118,
-    "hit_rate": 0.4777,
-    "brier": 0.2595,
+    "hits": 119,
+    "hit_rate": 0.4818,
+    "brier": 0.2589,
     "majority_class": "down",
-    "majority_rate": 0.502,
+    "majority_rate": 0.5061,
     "edge_vs_majority": -0.0243,
     "calibration": [
       {
@@ -10746,7 +10746,7 @@
       {
         "stated_confidence": 0.57,
         "n": 90,
-        "realized_hit_rate": 0.4333
+        "realized_hit_rate": 0.4444
       },
       {
         "stated_confidence": 0.61,
@@ -12976,9 +12976,9 @@
         "direction": "down",
         "confidence": 0.57,
         "prob_up": 0.43,
-        "actual_pct": 0.264,
-        "actual_dir": "up",
-        "hit": false
+        "actual_pct": -0.109,
+        "actual_dir": "down",
+        "hit": true
       }
     ]
   },
@@ -12988,14 +12988,14 @@
       "direction": "down",
       "confidence": 0.57,
       "honest_confidence": 0.5,
-      "actual_dir": "up",
-      "actual_pct": 0.264,
-      "hit": false
+      "actual_dir": "down",
+      "actual_pct": -0.109,
+      "hit": true
     },
     "running": {
-      "hits": 118,
+      "hits": 119,
       "n": 247,
-      "rate": 0.4777
+      "rate": 0.4818
     }
   },
   "calibration": {
